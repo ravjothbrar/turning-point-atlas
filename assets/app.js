@@ -593,7 +593,7 @@
 
 
   /* ---------- live wire ---------- */
-  var LIVE = { signals: [], watch: [], generated: null, fiscal: null };
+  var LIVE = { signals: [], watch: [], generated: null, fiscal: null, yields: {} };
   function getJSON(url) {
     var bust = url + (url.indexOf('?') < 0 ? '?' : '&') + 't=' + Math.floor(Date.now() / 6e5);
     return fetch(bust, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });
@@ -628,6 +628,11 @@
       sigs = sigs.filter(function (g) { return !/debt.?to.?(the.?)?penny|tot_pub_debt|public debt/i.test((g.series || '') + ' ' + (g.name || '')); });
       sigs.unshift(LIVE.fiscal);
     }
+    Object.keys(LIVE.yields).forEach(function (id) {
+      var y = LIVE.yields[id], i = -1;
+      sigs.forEach(function (g, k) { if (g.id === id) i = k; });
+      if (i >= 0) sigs[i] = Object.assign({}, sigs[i], y); else sigs.push(y);
+    });
     return sigs.filter(function (g) { return state.region === 'ALL' || g.region === state.region; });
   }
   function renderLive() {
@@ -645,9 +650,9 @@
       html += '<div class="grp">' + rg + '</div>';
       g.forEach(function (sg) {
         var chg = fmtChg(sg);
-        html += '<div class="sig' + (sg.livefeed ? ' livefeed' : '') + '"><span class="nm">' + esc(sg.name) + '</span>' +
+        html += '<div class="sig' + (sg.livefeed ? ' livefeed' : '') + '"' + (sg.note ? ' title="' + esc(sg.note) + '"' : '') + '><span class="nm">' + esc(sg.name) + '</span>' +
           '<span class="vl">' + fmtS(sg, sg.value) + (chg ? '<small class="' + (sg.change > 0 ? 'up' : '') + '">' + chg + '</small>' : '') + '</span>' +
-          '<span class="mt">' + esc(sg.period || '') + ' · ' + (sg.url ? '<a href="' + esc(sg.url) + '" target="_blank" rel="noopener" style="color:inherit">' + esc(sg.source || '') + '</a>' : esc(sg.source || '')) + (sg.released ? ' · out ' + esc(fmtDate(sg.released)) : '') + '</span>' +
+          '<span class="mt">' + esc(sg.period || '') + ' · ' + (sg.url ? '<a href="' + esc(sg.url) + '" target="_blank" rel="noopener" style="color:inherit">' + esc(sg.source || '') + '</a>' : esc(sg.source || '')) + (sg.released ? ' · out ' + esc(fmtDate(sg.released)) : '') + (sg.stale ? ' · <span class="amber">STALE</span>' : '') + (sg.note ? ' · <span title="' + esc(sg.note) + '">ⓘ</span>' : '') + '</span>' +
           sparkSVG(sg.spark, 72, 18) + '</div>';
       });
     });
@@ -690,6 +695,29 @@
       };
       renderLive();
     }).catch(function () { /* offline: keep the archived feed */ });
+  }
+  function pollYields() {
+    var yr = new Date().getUTCFullYear();
+    var url = 'https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/' + yr + '/all?type=daily_treasury_yield_curve&field_tdr_date_value=' + yr + '&page&_format=csv';
+    fetch(url).then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); }).then(function (t) {
+      var lines = t.trim().split(/\r?\n/), head = lines.shift().split(',').map(function (h) { return h.replace(/"/g, ''); });
+      var rows = lines.map(function (l) { return l.split(','); }).slice(0, 24).reverse(); // oldest first
+      if (rows.length < 2) return;
+      function iso(us) { var p = us.split('/'); return p[2] + '-' + p[0] + '-' + p[1]; }
+      function col(name) { var i = head.indexOf(name); return rows.map(function (r) { return parseFloat(r[i]); }); }
+      var y2 = col('2 Yr'), y10 = col('10 Yr'), last = rows[rows.length - 1];
+      var period = iso(last[0]);
+      function mk(id, name, vals) {
+        var n = vals.length;
+        return { id: id, region: 'US', topic: 'Rates', name: name, value: vals[n - 1], prev: vals[n - 2], change: +(vals[n - 1] - vals[n - 2]).toFixed(3),
+          unit: '%', period: period, released: period, freq: 'daily', source: 'US Treasury', livefeed: true,
+          url: 'https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve', spark: vals };
+      }
+      LIVE.yields.us_2y = mk('us_2y', '2-year Treasury yield', y2);
+      LIVE.yields.us_10y = mk('us_10y', '10-year Treasury yield', y10);
+      LIVE.yields.us_curve_10y2y = mk('us_curve_10y2y', '10y minus 2y spread', y10.map(function (v, i) { return +(v - y2[i]).toFixed(2); }));
+      renderLive();
+    }).catch(function () { /* fall back to data/live.json */ });
   }
   function tickClock() { var d = new Date(); $('clock').textContent = d.toISOString().slice(11, 19); }
   function setRTab(t) {
@@ -770,6 +798,7 @@
     render(); renderEvidence(); boot();
     loadExtra().then(function () { buildTabs(); render(); renderEvidence(); });
     pollFiscal(); setInterval(pollFiscal, 10 * 60 * 1000);
+    pollYields(); setInterval(pollYields, 15 * 60 * 1000);
     setInterval(function () { loadExtra().then(function () { render(); }); }, 30 * 60 * 1000);
     var tmr; window.addEventListener('resize', function () { clearTimeout(tmr); tmr = setTimeout(function () { renderBreakMap(); renderFork(); }, 120); });
   }
