@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turning Point Atlas</title>
+<meta name="description" content="When did the expected path break? UK economic moments where outcomes broke from published forecasts: what was expected, what happened, and the gap.">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Turning Point Atlas">
+<meta property="og:description" content="What was forecast, what happened, and the gap.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2303060A'/%3E%3Cpath d='M2 11 L8 9' stroke='%23D7E3E0' stroke-width='1.2'/%3E%3Cpath d='M8 9 L14 10' stroke='%237F9A96' stroke-width='1.2' stroke-dasharray='1.5 1.2'/%3E%3Cpath d='M8 9 L14 4' stroke='%2364F0C8' stroke-width='1.5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;600&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<nav class="topnav" aria-label="Sections">
+  <a class="mark" href="#top">TURNING POINT ATLAS</a>
+  <a class="maker" href="https://ravjothbrar.com" target="_blank" rel="noopener"><span>CREATED BY</span><b>RAVJOTH BRAR</b><span aria-hidden="true">↗</span></a>
+  <div class="navlinks"><a href="#instrument">&gt; instrument</a><a href="#method">&gt; method</a><a href="#evidence">&gt; evidence</a><a href="#limits">&gt; limits</a><a href="#spec">&gt; spec</a></div>
+</nav>
+
+<section class="hero" id="top">
+  <h1 class="statement">When did the expected path break?</h1>
+  <div class="hero-row">
+    <p class="hero-sub">What was forecast, what happened, and the gap. Five UK shocks, each scored against how wrong forecasts usually are.</p>
+    <div class="hero-actions"><a class="pill" href="#instrument">OPEN THE INSTRUMENT ↓</a></div>
+  </div>
+</section>
+
+<section class="inst-wrap" aria-label="Instrument">
+  <div class="inst" id="instrument">
+
+    <div class="boot" role="status" id="boot"><pre class="boot-log" id="bootLog"></pre><button type="button" class="boot-skip" id="bootSkip">SKIP ›</button></div>
+
+    <header class="ih">
+      <div class="ih-row">
+        <div class="wordmark"><span class="wm">TURNING POINT ATLAS</span><span class="wm-sub" id="wmSub">UK + US ECONOMY</span><span class="wm-sub">BUILT <span id="dataDate">—</span></span></div>
+        <div class="ih-right">
+          <span class="chip chip-status" id="liveChip" title="Live wire status"><i class="live"></i>LIVE <b id="liveN">—</b></span>
+          <span class="chip">UTC <b id="clock">—</b></span>
+          <span class="chip chip-amber" title="Figures transcribed from published releases; not yet checked against source files">EXPLORATORY</span>
+          <button class="btn" type="button" id="guideBtn">WHAT THESE LAYERS MEAN</button>
+        </div>
+      </div>
+      <div class="ih-row ih-row2">
+        <div class="regions" role="group" aria-label="Topic" id="tabs"></div>
+        <div class="chips" aria-live="polite">
+          <span class="chip">EVENTS <b id="cEvents">—</b></span>
+          <span class="chip">YEAR <b id="cYear">—</b></span>
+          <span class="chip">FORECAST <b id="cFc">—</b></span>
+          <span class="chip">GAP <b id="cGap">—</b></span>
+        </div>
+      </div>
+    </header>
+    <div class="ticker" id="ticker" aria-label="Live signals ticker"><div class="ticker-track" id="tickerTrack"></div></div>
+
+    <div class="ib">
+      <aside class="col col-l" aria-label="Layers and gaps by year">
+        <section class="panel">
+          <header class="ph"><h3>LAYERS</h3><span class="pchip" id="layerCount">6/6 ON</span></header>
+          <div class="pb layer-list" id="layers" role="group" aria-label="Fork view layers"></div>
+        </section>
+        <section class="panel">
+          <header class="ph"><h3>GAPS BY YEAR</h3><span class="pchip">× USUAL MISS</span></header>
+          <div class="pb">
+            <div class="spark-title">LARGEST GAP ÷ USUAL MISS, BY OUTCOME YEAR</div>
+            <div class="spark" id="spark"></div>
+            <p class="meta" id="sparkMeta">LINE = 1× · ABOVE IT IS UNUSUAL</p>
+          </div>
+        </section>
+        <section class="panel">
+          <header class="ph"><h3>THE RULE</h3><span class="pchip">FIXED</span></header>
+          <div class="pb"><p class="note">Unusual means the gap is bigger than 9 in 10 past misses for the same measure, at the same distance ahead.</p></div>
+        </section>
+      </aside>
+
+      <div class="mapwrap">
+        <div class="ctrls" role="toolbar" aria-label="View controls">
+          <button type="button" class="sq mode" id="tblBtn" aria-pressed="false" aria-label="Switch to table view">TBL</button>
+        </div>
+        <section class="bm" aria-label="Break map">
+          <div class="zone-h"><span class="lbl">BREAK MAP</span><span class="hint">CLICK A DOT · SIZE = GAP ÷ USUAL MISS</span></div>
+          <svg class="breakmap" id="breakmap" role="group" aria-label="Events by year and topic"></svg>
+        </section>
+        <section class="fk" aria-label="Fork view">
+          <div class="zone-h"><span class="lbl">FORK VIEW · <b class="mint" id="forkTitle">—</b></span><span class="hint" id="forkSub">—</span></div>
+          <svg class="fork" id="fork" role="img" aria-label="Expected versus actual path"></svg>
+        </section>
+        <div class="rewind">
+          <label class="slider-row" for="rewind"><span class="lbl">REWIND · HIDES EVERYTHING PUBLISHED AFTER</span><b id="rewindVal">—</b></label>
+          <input type="range" id="rewind" min="0" max="250" step="1" value="250">
+        </div>
+        <div class="legend" id="legend" aria-label="Legend"></div>
+        <div class="table-view" id="tableView" hidden>
+          <div class="tv-head"><span class="lbl">ALL EVENTS · CLICK A ROW TO OPEN</span></div>
+          <div class="tv-scroll"><table id="eventTable"></table></div>
+        </div>
+      </div>
+
+      <aside class="col col-r" aria-label="Signal guide, event detail and live wire">
+        <div class="rtabs" role="tablist" aria-label="Side panel">
+          <button type="button" role="tab" class="rt on" data-tab="guide" aria-selected="true" id="rtGuide">SIGNAL GUIDE</button>
+          <button type="button" role="tab" class="rt" data-tab="live" aria-selected="false" id="rtLive">LIVE WIRE</button>
+        </div>
+        <div class="tabpane" id="paneGuide" role="tabpanel" aria-labelledby="rtGuide">
+        <section class="panel">
+          <header class="ph"><h3>SIGNAL GUIDE</h3><span class="pchip" id="guideState">EVENT</span></header>
+          <div class="pb">
+            <p class="cell-sub" id="gKicker">—</p>
+            <p class="p-name" id="gName">—</p>
+            <dl class="guide" id="guide"></dl>
+          </div>
+        </section>
+        <section class="panel">
+          <header class="ph"><h3>THE GAP</h3><span class="pchip" id="gapChip">—</span></header>
+          <div class="pb scale">
+            <div class="big"><span class="lbl">GAP ÷ USUAL MISS</span><b id="bigRatio">—</b></div>
+            <div id="rows"></div>
+          </div>
+        </section>
+        <section class="panel">
+          <header class="ph"><h3>FOUR TESTS</h3><span class="pchip" id="testState">—</span></header>
+          <div class="pb"><ol class="tests" id="tests"></ol></div>
+        </section>
+        <section class="panel">
+          <header class="ph"><h3>SOURCES</h3><span class="pchip">TO VERIFY</span></header>
+          <div class="pb"><ul class="srcs" id="srcs"></ul></div>
+        </section>
+        </div>
+        <div class="tabpane" id="paneLive" role="tabpanel" aria-labelledby="rtLive" hidden>
+          <section class="panel">
+            <header class="ph"><h3>WATCH · OPEN QUESTIONS</h3><span class="pchip" id="watchChip">—</span></header>
+            <div class="pb"><p class="note">Today’s forecasts against the newest prints. Each becomes a turning point, or doesn’t.</p><div id="watch"></div></div>
+          </section>
+          <section class="panel">
+            <header class="ph"><h3>LIVE WIRE</h3><span class="pchip" id="wireChip">—</span></header>
+            <div class="pb" id="wire"><p class="empty">Loading signals…</p></div>
+          </section>
+        </div>
+      </aside>
+    </div>
+
+    <div class="guide-modal" id="guideModal" hidden role="dialog" aria-modal="true" aria-labelledby="gmTitle">
+      <div class="gm-head">
+        <div><h3 id="gmTitle">WHAT THESE LAYERS MEAN</h3><p class="gm-sub">Interpretation guides, not conclusions.</p></div>
+        <button type="button" class="btn" id="gmClose">CLOSE ✕</button>
+      </div>
+      <div class="gm-grid" id="gmGrid"></div>
+    </div>
+  </div>
+  <p class="attr-line">Exploratory. A gap shows expectations broke; it is not proof of cause.</p>
+</section>
+
+<section class="sec" id="method">
+  <div class="label">[Method]</div>
+  <div class="method-grid">
+    <article class="mcard"><div class="mno">01 · Before</div><p>The forecast published before the date.</p></article>
+    <article class="mcard"><div class="mno">02 · After</div><p>The outcome, as first published.</p></article>
+    <article class="mcard"><div class="mno">03 · Gap</div><p>Unusual if bigger than 9 in 10 past misses.</p></article>
+  </div>
+</section>
+
+<section class="dark-statement" aria-label="Statement">
+  <p class="statement statement-dark">A record of surprise, not proof of cause.</p>
+  <div class="hyphens" aria-hidden="true">------------------------</div>
+</section>
+
+<section class="sec" id="evidence">
+  <div class="label">[Evidence]</div>
+  <h2 class="h2">Each gap against past misses</h2>
+  <figure class="ev-frame">
+    <div class="ev-head"><span>GAP ÷ 90TH-PCT PAST MISS · LARGEST PER EVENT</span><span class="ev-big" id="evBig">—</span></div>
+    <div class="ev-metric" id="evRows"></div>
+    <figcaption>Above 1× passes the fourth test. Bands are provisional until recomputed from the OBR database.</figcaption>
+  </figure>
+  <p class="src">Source: OBR, HM Treasury, ONS, Bank of England releases named in the instrument · built <span class="built">29 Nov 2026</span></p>
+</section>
+
+<section class="sec" id="limits">
+  <div class="label">[Limits]</div>
+  <h2 class="h2">What this cannot tell you</h2>
+  <ul class="limits">
+    <li>An AI trained after an event may already know the answer.</li>
+    <li>Forecasts are infrequent; other news lands in between.</li>
+    <li>Some forecasts assume policy stays as announced.</li>
+    <li>Five chosen shocks can’t show how often paths break.</li>
+    <li>Figures are not yet checked against source files.</li>
+  </ul>
+</section>
+
+<section class="sec" id="spec">
+  <div class="label">[Spec]</div>
+  <h2 class="h2">At a glance</h2>
+  <div class="spec-grid">
+    <table class="spec">
+      <tr><th>SCOPE</th><td>UK economy · 5 candidate events, 2008–2022</td></tr>
+      <tr><th>TOPICS</th><td>Growth · Prices · Borrowing · Rates</td></tr>
+      <tr><th>EXPECTED</th><td>OBR and HM Treasury forecasts; Bank of England curve for gilts</td></tr>
+      <tr><th>OUTCOME</th><td>ONS, as first published, plus today’s revised figure</td></tr>
+      <tr><th>UNUSUAL</th><td>Gap &gt; 90th-percentile past miss, same measure, same horizon</td></tr>
+      <tr><th>REWIND</th><td>Hides every figure published after the chosen date</td></tr>
+      <tr><th>LAYERS</th><td>6, each with a four-line signal guide</td></tr>
+      <tr><th>USE</th><td>Rewindable test questions for AI forecasters: a date, an expectation to beat, an outcome to score</td></tr>
+      <tr><th>STACK</th><td>Static site · hand-written SVG · no server, no build</td></tr>
+      <tr><th>BUILT</th><td>29 Nov 2026 · exploratory</td></tr>
+    </table>
+    <div class="spec-side">
+      <p class="cli-note">Rewind to the day before, then score.</p>
+      <div class="cmd"><pre id="cmdText"><span class="pr">&gt;</span> rewind 2022-02-23
+<span class="pr">&gt;</span> expect cpi 2022 = 4.0%
+<span class="pr">&gt;</span> score cpi 2022 → 9.1% · gap 3.4×</pre><button type="button" class="copy" id="copyBtn">COPY</button></div>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <p class="attr">Created by <a href="https://ravjothbrar.com">Ravjoth Brar</a>.</p>
+  <div class="credit-hero">
+    <div class="label">[Backbone]</div>
+    <p>Office for Budget Responsibility, <b>historical forecasts database</b>: successive forecasts and outturns for almost 100 variables, OBR since 2010 and most earlier Treasury forecasts. <a href="https://obr.uk/data/" rel="noopener">obr.uk/data</a> →</p>
+  </div>
+  <div class="label">[Data credits]</div>
+  <ul class="credits">
+    <li><b>OBR</b>, Economic and fiscal outlooks, Mar 2016, Mar 2020, Oct 2021 · reuse terms to confirm</li>
+    <li><b>HM Treasury</b>, Budget 2008 economic forecast · Open Government Licence</li>
+    <li><b>ONS</b>, GDP, business investment, public sector finances, CPI · Open Government Licence</li>
+    <li><b>Bank of England</b>, yield curve archive · terms published separately, to confirm</li>
+  </ul>
+  <p class="foot-meta">Independent project. Not affiliated with the OBR, ONS, HM Treasury or the Bank of England. Every figure is transcribed and awaits checking against the source file. Built 29 Nov 2026.</p>
+</footer>
+
+<div class="tooltip" id="tip" hidden></div>
+
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
