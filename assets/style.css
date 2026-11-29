@@ -161,7 +161,7 @@ button { font: inherit; color: inherit; }
 .fk .hint { letter-spacing: .06em; text-transform: none; }
 .bm { flex: 0 0 auto; border-bottom: 1px solid var(--in-line); }
 .fk { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; }
-.breakmap { display: block; width: 100%; height: 236px; }
+.breakmap { display: block; width: 100%; height: 262px; }
 .fork { display: block; width: 100%; flex: 1 1 auto; min-height: 240px; }
 .ctrls { z-index: 9; flex-direction: column; gap: 4px; display: flex; position: absolute; top: 10px; left: 12px; }
 .sq { width: 32px; height: 32px; color: var(--t1); font: 500 14px/1 var(--mono); background: #03060ab8; border: 1px solid #d7e3e047; border-radius: 2px; justify-content: center; align-items: center; padding: 0; display: inline-flex; }

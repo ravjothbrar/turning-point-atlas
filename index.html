@@ -26,7 +26,7 @@
 <section class="hero" id="top">
   <h1 class="statement">When did the expected path break?</h1>
   <div class="hero-row">
-    <p class="hero-sub">What was forecast, what happened, and the gap. Five UK shocks, each scored against how wrong forecasts usually are.</p>
+    <p class="hero-sub">What was forecast, what happened, and the gap. Twelve UK and US moments, scored against how wrong forecasts usually are, with live open questions.</p>
     <div class="hero-actions"><a class="pill" href="#instrument">OPEN THE INSTRUMENT ↓</a></div>
   </div>
 </section>
@@ -152,7 +152,7 @@
       <div class="gm-grid" id="gmGrid"></div>
     </div>
   </div>
-  <p class="attr-line">Exploratory. A gap shows expectations broke; it is not proof of cause.</p>
+  <p class="attr-line">Exploratory. A gap shows expectations broke; it is not proof of cause. Independent project; not affiliated.</p>
 </section>
 
 <section class="sec" id="method">
@@ -187,7 +187,7 @@
     <li>An AI trained after an event may already know the answer.</li>
     <li>Forecasts are infrequent; other news lands in between.</li>
     <li>Some forecasts assume policy stays as announced.</li>
-    <li>Five chosen shocks can’t show how often paths break.</li>
+    <li>Twelve chosen moments can’t show how often paths break.</li>
     <li>Some bands rest on only a handful of past forecasts.</li>
   </ul>
 </section>
@@ -197,12 +197,13 @@
   <h2 class="h2">At a glance</h2>
   <div class="spec-grid">
     <table class="spec">
-      <tr><th>SCOPE</th><td>UK economy · 5 candidate events, 2008–2022</td></tr>
-      <tr><th>TOPICS</th><td>Growth · Prices · Borrowing · Rates</td></tr>
-      <tr><th>EXPECTED</th><td>OBR and HM Treasury forecasts; Bank of England curve for gilts</td></tr>
-      <tr><th>OUTCOME</th><td>ONS, as first published, plus today’s revised figure</td></tr>
+      <tr><th>SCOPE</th><td>UK + US economies · 12 candidate events, 2008–2025 · 5 open questions</td></tr>
+      <tr><th>TOPICS</th><td>Growth · Prices · Jobs · Borrowing · Rates</td></tr>
+      <tr><th>EXPECTED</th><td>UK: OBR and HM Treasury forecasts, Bank of England curve. US: Philadelphia Fed SPF median, CBO baselines, Treasury curve</td></tr>
+      <tr><th>OUTCOME</th><td>As first published (ONS real-time, ALFRED vintages), plus today’s revised figure</td></tr>
       <tr><th>UNUSUAL</th><td>Gap &gt; 90th-percentile past miss, same measure, same horizon</td></tr>
       <tr><th>REWIND</th><td>Hides every figure published after the chosen date</td></tr>
+      <tr><th>LIVE</th><td>24 signals refreshed every 6 hours; Treasury debt and yields polled in the browser</td></tr>
       <tr><th>LAYERS</th><td>6, each with a four-line signal guide</td></tr>
       <tr><th>USE</th><td>Rewindable test questions for AI forecasters: a date, an expectation to beat, an outcome to score</td></tr>
       <tr><th>STACK</th><td>Static site · hand-written SVG · GitHub Actions refresh · no server, no build</td></tr>
@@ -228,9 +229,14 @@
     <li><b>OBR</b>, historical official forecasts database (Oct 2026) · Open Government Licence</li>
     <li><b>HM Treasury</b>, Budget 2008 economic forecast · Open Government Licence</li>
     <li><b>ONS</b>, GDP, business investment, public sector finances, CPI · Open Government Licence</li>
+    <li><b>Philadelphia Fed</b>, Survey of Professional Forecasters and Real-Time Data Set</li>
+    <li><b>FRED / ALFRED</b>, Federal Reserve Bank of St. Louis, current and vintage series</li>
+    <li><b>CBO</b>, historical baseline projections (US-CBO/eval-projections) · public domain</li>
+    <li><b>US Treasury</b>, daily par yield curve, Fiscal Data API (debt to the penny, Monthly Treasury Statement) · public domain</li>
+    <li><b>BLS, BEA</b> via FRED · public domain</li>
     <li><b>Bank of England</b>, database (IUDMNZC) and yield-curve archive · Open Government Licence, except selected exchange-rate and third-party series</li>
   </ul>
-  <p class="foot-meta">Independent project. Not affiliated with the OBR, ONS, HM Treasury or the Bank of England. UK figures checked against OBR, ONS and Bank of England files on 29 Nov 2026; some pre-2011 release days are month-accurate only. Built 29 Nov 2026.</p>
+  <p class="foot-meta">Independent project. Not affiliated with any data publisher, or with Epochal. UK figures checked against OBR, ONS and Bank of England files on 29 Nov 2026; some pre-2011 release days are month-accurate only. Built 29 Nov 2026.</p>
 </footer>
 
 <div class="tooltip" id="tip" hidden></div>

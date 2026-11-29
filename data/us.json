@@ -1,0 +1,1656 @@
+{
+ "generated": "2026-11-29T17:05:08+00:00",
+ "region": "US",
+ "events": [
+  {
+   "id": "us-lehman",
+   "region": "US",
+   "title": "Lehman Brothers collapse",
+   "short": "Lehman",
+   "date": "2008-09-15",
+   "topic": "Growth",
+   "measure": "US real GDP growth, annual average",
+   "unit": "%",
+   "unitShort": "%",
+   "axis": "year",
+   "forecast": {
+    "label": "Philadelphia Fed SPF, 2008 Q3 (median)",
+    "published": "2008-08-12",
+    "note": "Survey deadline 2008-08-07. Annual growth derived from the median level forecasts.",
+    "points": [
+     {
+      "x": 2007.5,
+      "v": 2.03,
+      "label": "2007",
+      "band": 0
+     },
+     {
+      "x": 2008.5,
+      "v": 1.68,
+      "label": "2008",
+      "band": 0.54
+     },
+     {
+      "x": 2009.5,
+      "v": 1.55,
+      "label": "2009",
+      "band": 1.86
+     }
+    ]
+   },
+   "history": [
+    {
+     "x": 2005.5,
+     "v": 3.49,
+     "label": "2005",
+     "pub": "2006-01-27"
+    },
+    {
+     "x": 2006.5,
+     "v": 3.38,
+     "label": "2006",
+     "pub": "2007-01-31"
+    },
+    {
+     "x": 2007.5,
+     "v": 2.19,
+     "label": "2007",
+     "pub": "2008-01-30"
+    }
+   ],
+   "obs": [
+    {
+     "x": 2008.5,
+     "v": 1.28,
+     "label": "2008",
+     "pub": "2009-01-30"
+    },
+    {
+     "x": 2009.5,
+     "v": -2.43,
+     "label": "2009",
+     "pub": "2010-01-29"
+    }
+   ],
+   "revised": [
+    {
+     "x": 2008.5,
+     "v": 0.11,
+     "label": "2008",
+     "pub": "2026-11-25"
+    },
+    {
+     "x": 2009.5,
+     "v": -2.58,
+     "label": "2009",
+     "pub": "2026-11-25"
+    }
+   ],
+   "domain": [
+    2004.8,
+    2009.9
+   ],
+   "guide": {
+    "meaning": "Growth the median professional forecaster expected a month before Lehman, against growth first reported.",
+    "why": "The 2009 contraction was outside anything the survey had been missing by in normal times.",
+    "weakness": "Band = 90th percentile of |first release - median| for Q3 surveys 1990-2019, leaving out 2008-09 (28 and 27 years); growth was already slowing before September.",
+    "example": "2009: expected +1.6%, first reported −2.4%."
+   },
+   "sources": [
+    "Philadelphia Fed SPF medianlevel.xlsx, sheet RGDP (RGDPA, RGDPB), survey 2008 Q3",
+    "Philadelphia Fed RTDSM routputMvQd.xlsx, vintage ROUTPUT08M8 (2006-07 levels)",
+    "ALFRED GDPC1, first vintage after each year end (first published)",
+    "FRED GDPC1, vintage 2026-11-25 (revised)"
+   ]
+  },
+  {
+   "id": "us-covid-jobs",
+   "region": "US",
+   "title": "First US Covid lockdowns",
+   "short": "Lockdowns",
+   "date": "2020-03-13",
+   "topic": "Jobs",
+   "measure": "US unemployment rate, quarterly average",
+   "unit": "%",
+   "unitShort": "%",
+   "axis": "quarter",
+   "forecast": {
+    "label": "Philadelphia Fed SPF, 2020 Q1 (median)",
+    "published": "2020-02-14",
+    "note": "Survey deadline 2020-02-11, a month before the national emergency.",
+    "points": [
+     {
+      "x": 2019.875,
+      "v": 3.5,
+      "label": "2019 Q4",
+      "band": 0
+     },
+     {
+      "x": 2020.125,
+      "v": 3.56,
+      "label": "2020 Q1",
+      "band": 0.2
+     },
+     {
+      "x": 2020.375,
+      "v": 3.51,
+      "label": "2020 Q2",
+      "band": 0.43
+     },
+     {
+      "x": 2020.625,
+      "v": 3.55,
+      "label": "2020 Q3",
+      "band": 0.61
+     },
+     {
+      "x": 2020.875,
+      "v": 3.58,
+      "label": "2020 Q4",
+      "band": 0.89
+     },
+     {
+      "x": 2021.125,
+      "v": 3.59,
+      "label": "2021 Q1",
+      "band": 1.01
+     }
+    ]
+   },
+   "history": [
+    {
+     "x": 2019.125,
+     "v": 3.87,
+     "label": "2019 Q1",
+     "pub": "2019-04-05"
+    },
+    {
+     "x": 2019.375,
+     "v": 3.63,
+     "label": "2019 Q2",
+     "pub": "2019-07-05"
+    },
+    {
+     "x": 2019.625,
+     "v": 3.63,
+     "label": "2019 Q3",
+     "pub": "2019-10-04"
+    },
+    {
+     "x": 2019.875,
+     "v": 3.53,
+     "label": "2019 Q4",
+     "pub": "2020-01-10"
+    }
+   ],
+   "obs": [
+    {
+     "x": 2020.125,
+     "v": 3.83,
+     "label": "2020 Q1",
+     "pub": "2020-04-03"
+    },
+    {
+     "x": 2020.375,
+     "v": 13.03,
+     "label": "2020 Q2",
+     "pub": "2020-07-02"
+    },
+    {
+     "x": 2020.625,
+     "v": 8.83,
+     "label": "2020 Q3",
+     "pub": "2020-10-02"
+    },
+    {
+     "x": 2020.875,
+     "v": 6.77,
+     "label": "2020 Q4",
+     "pub": "2021-01-08"
+    },
+    {
+     "x": 2021.125,
+     "v": 6.17,
+     "label": "2021 Q1",
+     "pub": "2021-04-02"
+    }
+   ],
+   "revised": [
+    {
+     "x": 2020.125,
+     "v": 3.83,
+     "label": "2020 Q1",
+     "pub": "2026-11-06"
+    },
+    {
+     "x": 2020.375,
+     "v": 13.0,
+     "label": "2020 Q2",
+     "pub": "2026-11-06"
+    },
+    {
+     "x": 2020.625,
+     "v": 8.8,
+     "label": "2020 Q3",
+     "pub": "2026-11-06"
+    },
+    {
+     "x": 2020.875,
+     "v": 6.77,
+     "label": "2020 Q4",
+     "pub": "2026-11-06"
+    },
+    {
+     "x": 2021.125,
+     "v": 6.23,
+     "label": "2021 Q1",
+     "pub": "2026-11-06"
+    }
+   ],
+   "revisedNote": "Unemployment is revised only through seasonal factors; changes are small.",
+   "domain": [
+    2018.9,
+    2021.4
+   ],
+   "guide": {
+    "meaning": "Unemployment forecasters expected a month before the emergency, against the rate first reported.",
+    "why": "Job losses in spring 2020 were the fastest in the post-war record.",
+    "weakness": "Band = 90th percentile of |first release - median| by quarters ahead, all SPF surveys 1990-2019 (116-120 errors each); lockdowns were a policy choice, not an economic forecast miss.",
+    "example": "April 2020: first reported 14.7% (the highest in that vintage, back to 1948); Q2 expected 3.5%."
+   },
+   "sources": [
+    "Philadelphia Fed SPF medianlevel.xlsx, sheet UNEMP (UNEMP1-UNEMP6), survey 2020 Q1",
+    "Philadelphia Fed RTDSM rucQvMd.xlsx (bands)",
+    "ALFRED UNRATE, first vintage after each quarter (first published; April 2020 vintage 2020-05-08)",
+    "FRED UNRATE, vintage 2026-11-06 (revised)"
+   ]
+  },
+  {
+   "id": "us-covid-deficit",
+   "region": "US",
+   "title": "First US Covid lockdowns",
+   "short": "Lockdowns",
+   "date": "2020-03-13",
+   "topic": "Borrowing",
+   "measure": "Federal budget deficit, fiscal year (Oct-Sep)",
+   "unit": "$bn",
+   "unitShort": "$bn",
+   "axis": "fy",
+   "forecast": {
+    "label": "CBO, Budget and Economic Outlook, January 2020",
+    "published": "2020-01-28",
+    "note": "A baseline assumes current law continues; it is not a forecast of new policy.",
+    "points": [
+     {
+      "x": 2018.75,
+      "v": 984.0,
+      "label": "FY2019",
+      "band": 0
+     },
+     {
+      "x": 2019.75,
+      "v": 1019.0,
+      "label": "FY2020",
+      "band": 242.22
+     },
+     {
+      "x": 2020.75,
+      "v": 999.0,
+      "label": "FY2021",
+      "band": 520.52
+     },
+     {
+      "x": 2021.75,
+      "v": 1112.0,
+      "label": "FY2022",
+      "band": 1060.69
+     }
+    ]
+   },
+   "history": [
+    {
+     "x": 2016.75,
+     "v": 666.0,
+     "label": "FY2017",
+     "pub": "2017-10-20"
+    },
+    {
+     "x": 2017.75,
+     "v": 779.0,
+     "label": "FY2018",
+     "pub": "2018-10-15"
+    },
+    {
+     "x": 2018.75,
+     "v": 984.0,
+     "label": "FY2019",
+     "pub": "2019-10-25"
+    }
+   ],
+   "obs": [
+    {
+     "x": 2019.75,
+     "v": 3132.0,
+     "label": "FY2020",
+     "pub": "2020-10-16"
+    },
+    {
+     "x": 2020.75,
+     "v": 2772.0,
+     "label": "FY2021",
+     "pub": "2021-10-22"
+    },
+    {
+     "x": 2021.75,
+     "v": 1375.0,
+     "label": "FY2022",
+     "pub": "2022-10-21"
+    }
+   ],
+   "revised": [
+    {
+     "x": 2019.75,
+     "v": 3132.0,
+     "label": "FY2020",
+     "pub": "2021-10-22"
+    },
+    {
+     "x": 2020.75,
+     "v": 2776.0,
+     "label": "FY2021",
+     "pub": "2022-10-21"
+    },
+    {
+     "x": 2021.75,
+     "v": 1375.0,
+     "label": "FY2022",
+     "pub": "2023-10-20"
+    }
+   ],
+   "revisedNote": "Revised = the figure restated in the following September Monthly Treasury Statement.",
+   "domain": [
+    2016.4,
+    2022.1
+   ],
+   "guide": {
+    "meaning": "The deficit CBO projected six weeks before the emergency, against the deficit Treasury first reported.",
+    "why": "Pandemic relief laws made FY2020 the largest deficit in dollars on record.",
+    "weakness": "Band = 90th percentile of |actual - projection| as a share of GDP, CBO spring baselines 1984-2019 (34-36 errors per year ahead), scaled by each year’s nominal GDP; mostly a policy gap.",
+    "example": "FY2020: projected $1,019 bn, first reported $3,132 bn."
+   },
+   "sources": [
+    "CBO eval-projections baselines.csv, deficit Total, baseline_date 2020-01-01",
+    "CBO eval-projections actuals.csv (bands)",
+    "Treasury Fiscal Data, MTS table 1, September of each FY (Year-to-Date deficit)",
+    "ALFRED MTSDS133FMS vintage dates (publication dates)",
+    "FRED GDP (fiscal-year GDP for bands)"
+   ]
+  },
+  {
+   "id": "us-ukraine-cpi",
+   "region": "US",
+   "title": "Russia’s full-scale invasion of Ukraine",
+   "short": "Ukraine",
+   "date": "2022-02-24",
+   "topic": "Prices",
+   "measure": "US CPI inflation, Q4 on Q4",
+   "unit": "%",
+   "unitShort": "%",
+   "axis": "year",
+   "forecast": {
+    "label": "Philadelphia Fed SPF, 2022 Q1 (median)",
+    "published": "2022-02-11",
+    "note": "Survey deadline 2022-02-07. SPF annual CPI forecasts are Q4-on-Q4 rates.",
+    "points": [
+     {
+      "x": 2021.5,
+      "v": 6.75,
+      "label": "2021",
+      "band": 0
+     },
+     {
+      "x": 2022.5,
+      "v": 3.75,
+      "label": "2022",
+      "band": 1.5
+     },
+     {
+      "x": 2023.5,
+      "v": 2.37,
+      "label": "2023",
+      "band": 1.48
+     },
+     {
+      "x": 2024.5,
+      "v": 2.3,
+      "label": "2024",
+      "band": 1.1
+     }
+    ]
+   },
+   "history": [
+    {
+     "x": 2018.5,
+     "v": 2.23,
+     "label": "2018",
+     "pub": "2019-01-11"
+    },
+    {
+     "x": 2019.5,
+     "v": 2.04,
+     "label": "2019",
+     "pub": "2020-01-14"
+    },
+    {
+     "x": 2020.5,
+     "v": 1.22,
+     "label": "2020",
+     "pub": "2021-01-13"
+    }
+   ],
+   "obs": [
+    {
+     "x": 2022.5,
+     "v": 7.1,
+     "label": "2022",
+     "pub": "2023-01-12"
+    },
+    {
+     "x": 2023.5,
+     "v": 3.22,
+     "label": "2023",
+     "pub": "2024-01-11"
+    },
+    {
+     "x": 2024.5,
+     "v": 2.74,
+     "label": "2024",
+     "pub": "2025-01-15"
+    }
+   ],
+   "revised": [
+    {
+     "x": 2022.5,
+     "v": 7.09,
+     "label": "2022",
+     "pub": "2026-11-10"
+    },
+    {
+     "x": 2023.5,
+     "v": 3.23,
+     "label": "2023",
+     "pub": "2026-11-10"
+    },
+    {
+     "x": 2024.5,
+     "v": 2.72,
+     "label": "2024",
+     "pub": "2026-11-10"
+    }
+   ],
+   "revisedNote": "Seasonally adjusted CPI is revised only through seasonal factors.",
+   "domain": [
+    2017.8,
+    2025.2
+   ],
+   "guide": {
+    "meaning": "Inflation the median forecaster expected before the event, against inflation first reported.",
+    "why": "The highest US inflation in four decades, already rising before the invasion.",
+    "weakness": "Band = 90th percentile of |first release - median| for Q1 surveys 1990-2019 (30/29/12 errors for 0/1/2 years ahead). Pre-1999 actuals use the earliest RTDSM CPI vintage (Nov 1998).",
+    "example": "2022: expected 3.8%, first reported 7.1%."
+   },
+   "sources": [
+    "Philadelphia Fed SPF medianlevel.xlsx, sheet CPI (CPIA, CPIB, CPIC), survey 2022 Q1",
+    "Philadelphia Fed RTDSM pcpiMvMd.xlsx (bands)",
+    "ALFRED CPIAUCSL, vintage 2022-01-12 (anchor) and first vintage after each December (first published)",
+    "FRED CPIAUCSL, vintage 2026-11-10 (revised)"
+   ]
+  },
+  {
+   "id": "us-svb",
+   "region": "US",
+   "title": "Silicon Valley Bank failure",
+   "short": "SVB",
+   "date": "2023-03-10",
+   "topic": "Rates",
+   "measure": "US 2-year Treasury yield, daily close",
+   "unit": "%",
+   "unitShort": "%",
+   "axis": "day",
+   "forecast": {
+    "label": "Treasury par curve, 8 Mar 2023 close (held flat)",
+    "published": "2023-03-08",
+    "note": "Flat at the prior close: a market price, not a pure forecast.",
+    "points": [
+     {
+      "x": 2023.1808,
+      "v": 5.05,
+      "label": "2023-03-08",
+      "band": 0
+     },
+     {
+      "x": 2023.1836,
+      "v": 5.05,
+      "label": "2023-03-09",
+      "band": 0.05
+     },
+     {
+      "x": 2023.1863,
+      "v": 5.05,
+      "label": "2023-03-10",
+      "band": 0.07
+     },
+     {
+      "x": 2023.1945,
+      "v": 5.05,
+      "label": "2023-03-13",
+      "band": 0.08
+     },
+     {
+      "x": 2023.1973,
+      "v": 5.05,
+      "label": "2023-03-14",
+      "band": 0.09
+     },
+     {
+      "x": 2023.2,
+      "v": 5.05,
+      "label": "2023-03-15",
+      "band": 0.1
+     },
+     {
+      "x": 2023.2027,
+      "v": 5.05,
+      "label": "2023-03-16",
+      "band": 0.11
+     },
+     {
+      "x": 2023.2055,
+      "v": 5.05,
+      "label": "2023-03-17",
+      "band": 0.12
+     },
+     {
+      "x": 2023.2137,
+      "v": 5.05,
+      "label": "2023-03-20",
+      "band": 0.13
+     },
+     {
+      "x": 2023.2164,
+      "v": 5.05,
+      "label": "2023-03-21",
+      "band": 0.13
+     },
+     {
+      "x": 2023.2192,
+      "v": 5.05,
+      "label": "2023-03-22",
+      "band": 0.14
+     },
+     {
+      "x": 2023.2219,
+      "v": 5.05,
+      "label": "2023-03-23",
+      "band": 0.15
+     },
+     {
+      "x": 2023.2247,
+      "v": 5.05,
+      "label": "2023-03-24",
+      "band": 0.15
+     },
+     {
+      "x": 2023.2329,
+      "v": 5.05,
+      "label": "2023-03-27",
+      "band": 0.16
+     },
+     {
+      "x": 2023.2356,
+      "v": 5.05,
+      "label": "2023-03-28",
+      "band": 0.17
+     },
+     {
+      "x": 2023.2384,
+      "v": 5.05,
+      "label": "2023-03-29",
+      "band": 0.17
+     },
+     {
+      "x": 2023.2411,
+      "v": 5.05,
+      "label": "2023-03-30",
+      "band": 0.18
+     },
+     {
+      "x": 2023.2438,
+      "v": 5.05,
+      "label": "2023-03-31",
+      "band": 0.18
+     },
+     {
+      "x": 2023.2521,
+      "v": 5.05,
+      "label": "2023-04-03",
+      "band": 0.19
+     },
+     {
+      "x": 2023.2548,
+      "v": 5.05,
+      "label": "2023-04-04",
+      "band": 0.19
+     },
+     {
+      "x": 2023.2575,
+      "v": 5.05,
+      "label": "2023-04-05",
+      "band": 0.2
+     },
+     {
+      "x": 2023.2603,
+      "v": 5.05,
+      "label": "2023-04-06",
+      "band": 0.21
+     },
+     {
+      "x": 2023.263,
+      "v": 5.05,
+      "label": "2023-04-07",
+      "band": 0.21
+     },
+     {
+      "x": 2023.2712,
+      "v": 5.05,
+      "label": "2023-04-10",
+      "band": 0.21
+     },
+     {
+      "x": 2023.274,
+      "v": 5.05,
+      "label": "2023-04-11",
+      "band": 0.21
+     },
+     {
+      "x": 2023.2767,
+      "v": 5.05,
+      "label": "2023-04-12",
+      "band": 0.22
+     },
+     {
+      "x": 2023.2795,
+      "v": 5.05,
+      "label": "2023-04-13",
+      "band": 0.22
+     },
+     {
+      "x": 2023.2822,
+      "v": 5.05,
+      "label": "2023-04-14",
+      "band": 0.23
+     },
+     {
+      "x": 2023.2904,
+      "v": 5.05,
+      "label": "2023-04-17",
+      "band": 0.23
+     },
+     {
+      "x": 2023.2932,
+      "v": 5.05,
+      "label": "2023-04-18",
+      "band": 0.24
+     },
+     {
+      "x": 2023.2959,
+      "v": 5.05,
+      "label": "2023-04-19",
+      "band": 0.24
+     }
+    ]
+   },
+   "history": [
+    {
+     "x": 2023.1562,
+     "v": 4.78,
+     "label": "2023-02-27",
+     "pub": "2023-02-27"
+    },
+    {
+     "x": 2023.1589,
+     "v": 4.81,
+     "label": "2023-02-28",
+     "pub": "2023-02-28"
+    },
+    {
+     "x": 2023.1616,
+     "v": 4.89,
+     "label": "2023-03-01",
+     "pub": "2023-03-01"
+    },
+    {
+     "x": 2023.1644,
+     "v": 4.89,
+     "label": "2023-03-02",
+     "pub": "2023-03-02"
+    },
+    {
+     "x": 2023.1671,
+     "v": 4.86,
+     "label": "2023-03-03",
+     "pub": "2023-03-03"
+    },
+    {
+     "x": 2023.1753,
+     "v": 4.89,
+     "label": "2023-03-06",
+     "pub": "2023-03-06"
+    },
+    {
+     "x": 2023.1781,
+     "v": 5.0,
+     "label": "2023-03-07",
+     "pub": "2023-03-07"
+    },
+    {
+     "x": 2023.1808,
+     "v": 5.05,
+     "label": "2023-03-08",
+     "pub": "2023-03-08"
+    }
+   ],
+   "obs": [
+    {
+     "x": 2023.1836,
+     "v": 4.9,
+     "label": "2023-03-09",
+     "pub": "2023-03-09"
+    },
+    {
+     "x": 2023.1863,
+     "v": 4.6,
+     "label": "2023-03-10",
+     "pub": "2023-03-10"
+    },
+    {
+     "x": 2023.1945,
+     "v": 4.03,
+     "label": "2023-03-13",
+     "pub": "2023-03-13"
+    },
+    {
+     "x": 2023.1973,
+     "v": 4.2,
+     "label": "2023-03-14",
+     "pub": "2023-03-14"
+    },
+    {
+     "x": 2023.2,
+     "v": 3.93,
+     "label": "2023-03-15",
+     "pub": "2023-03-15"
+    },
+    {
+     "x": 2023.2027,
+     "v": 4.14,
+     "label": "2023-03-16",
+     "pub": "2023-03-16"
+    },
+    {
+     "x": 2023.2055,
+     "v": 3.81,
+     "label": "2023-03-17",
+     "pub": "2023-03-17"
+    },
+    {
+     "x": 2023.2137,
+     "v": 3.92,
+     "label": "2023-03-20",
+     "pub": "2023-03-20"
+    },
+    {
+     "x": 2023.2164,
+     "v": 4.17,
+     "label": "2023-03-21",
+     "pub": "2023-03-21"
+    },
+    {
+     "x": 2023.2192,
+     "v": 3.96,
+     "label": "2023-03-22",
+     "pub": "2023-03-22"
+    },
+    {
+     "x": 2023.2219,
+     "v": 3.76,
+     "label": "2023-03-23",
+     "pub": "2023-03-23"
+    },
+    {
+     "x": 2023.2247,
+     "v": 3.76,
+     "label": "2023-03-24",
+     "pub": "2023-03-24"
+    },
+    {
+     "x": 2023.2329,
+     "v": 3.94,
+     "label": "2023-03-27",
+     "pub": "2023-03-27"
+    },
+    {
+     "x": 2023.2356,
+     "v": 4.02,
+     "label": "2023-03-28",
+     "pub": "2023-03-28"
+    },
+    {
+     "x": 2023.2384,
+     "v": 4.08,
+     "label": "2023-03-29",
+     "pub": "2023-03-29"
+    },
+    {
+     "x": 2023.2411,
+     "v": 4.1,
+     "label": "2023-03-30",
+     "pub": "2023-03-30"
+    },
+    {
+     "x": 2023.2438,
+     "v": 4.06,
+     "label": "2023-03-31",
+     "pub": "2023-03-31"
+    },
+    {
+     "x": 2023.2521,
+     "v": 3.97,
+     "label": "2023-04-03",
+     "pub": "2023-04-03"
+    },
+    {
+     "x": 2023.2548,
+     "v": 3.84,
+     "label": "2023-04-04",
+     "pub": "2023-04-04"
+    },
+    {
+     "x": 2023.2575,
+     "v": 3.79,
+     "label": "2023-04-05",
+     "pub": "2023-04-05"
+    },
+    {
+     "x": 2023.2603,
+     "v": 3.82,
+     "label": "2023-04-06",
+     "pub": "2023-04-06"
+    },
+    {
+     "x": 2023.263,
+     "v": 3.97,
+     "label": "2023-04-07",
+     "pub": "2023-04-07"
+    },
+    {
+     "x": 2023.2712,
+     "v": 4.0,
+     "label": "2023-04-10",
+     "pub": "2023-04-10"
+    },
+    {
+     "x": 2023.274,
+     "v": 4.03,
+     "label": "2023-04-11",
+     "pub": "2023-04-11"
+    },
+    {
+     "x": 2023.2767,
+     "v": 3.95,
+     "label": "2023-04-12",
+     "pub": "2023-04-12"
+    },
+    {
+     "x": 2023.2795,
+     "v": 3.96,
+     "label": "2023-04-13",
+     "pub": "2023-04-13"
+    },
+    {
+     "x": 2023.2822,
+     "v": 4.08,
+     "label": "2023-04-14",
+     "pub": "2023-04-14"
+    },
+    {
+     "x": 2023.2904,
+     "v": 4.18,
+     "label": "2023-04-17",
+     "pub": "2023-04-17"
+    },
+    {
+     "x": 2023.2932,
+     "v": 4.19,
+     "label": "2023-04-18",
+     "pub": "2023-04-18"
+    },
+    {
+     "x": 2023.2959,
+     "v": 4.24,
+     "label": "2023-04-19",
+     "pub": "2023-04-19"
+    }
+   ],
+   "revised": [],
+   "revisedNote": "Market yields are not revised.",
+   "domain": [
+    2023.1532,
+    2023.3019
+   ],
+   "guide": {
+    "meaning": "The yield at the close before the event, held flat, against the closes that followed.",
+    "why": "Markets abruptly priced out further Fed hikes as bank runs spread.",
+    "weakness": "Band = 90th percentile of |k-trading-day change| in DGS2, 2010-2019. SVB announced its losses after the 8 Mar close; the Fed still raised rates on 22 Mar.",
+    "example": "2023-03-13: priced 5.05%, closed 4.03%."
+   },
+   "sources": [
+    "US Treasury, Daily Treasury Par Yield Curve Rates (2 Yr column), 2023-02 to 2023-05",
+    "FRED DGS2, 2010-2019 (bands)"
+   ]
+  },
+  {
+   "id": "us-tariffs-cpi",
+   "region": "US",
+   "title": "“Liberation Day” tariffs",
+   "short": "Tariffs",
+   "date": "2025-04-02",
+   "topic": "Prices",
+   "measure": "US CPI inflation, Q4 on Q4",
+   "unit": "%",
+   "unitShort": "%",
+   "axis": "year",
+   "forecast": {
+    "label": "Philadelphia Fed SPF, 2025 Q1 (median)",
+    "published": "2025-02-14",
+    "note": "Survey deadline 2025-02-11. SPF annual CPI forecasts are Q4-on-Q4 rates.",
+    "points": [
+     {
+      "x": 2024.5,
+      "v": 2.74,
+      "label": "2024",
+      "band": 0
+     },
+     {
+      "x": 2025.5,
+      "v": 2.8,
+      "label": "2025",
+      "band": 1.5
+     },
+     {
+      "x": 2026.5,
+      "v": 2.55,
+      "label": "2026",
+      "band": 1.48
+     },
+     {
+      "x": 2027.5,
+      "v": 2.3,
+      "label": "2027",
+      "band": 1.1
+     }
+    ]
+   },
+   "history": [
+    {
+     "x": 2022.5,
+     "v": 7.1,
+     "label": "2022",
+     "pub": "2023-01-12"
+    },
+    {
+     "x": 2023.5,
+     "v": 3.22,
+     "label": "2023",
+     "pub": "2024-01-11"
+    },
+    {
+     "x": 2024.5,
+     "v": 2.74,
+     "label": "2024",
+     "pub": "2025-01-15"
+    }
+   ],
+   "obs": [
+    {
+     "x": 2025.5,
+     "v": 2.84,
+     "label": "2025",
+     "pub": "2026-01-13"
+    }
+   ],
+   "revised": [
+    {
+     "x": 2025.5,
+     "v": 2.83,
+     "label": "2025",
+     "pub": "2026-11-10"
+    }
+   ],
+   "revisedNote": "Seasonally adjusted CPI is revised only through seasonal factors.",
+   "domain": [
+    2021.8,
+    2027.2
+   ],
+   "guide": {
+    "meaning": "Inflation the median forecaster expected before the event, against inflation first reported.",
+    "why": "The largest US tariff increase in decades; a test after most AI training cut-offs.",
+    "weakness": "Band = 90th percentile of |first release - median| for Q1 surveys 1990-2019 (30/29/12 errors for 0/1/2 years ahead). October 2025 CPI was never published (shutdown), so Q4 2025 averages two months. 2026-27 are still open.",
+    "example": "2025: expected 2.8%, first reported 2.8%."
+   },
+   "sources": [
+    "Philadelphia Fed SPF medianlevel.xlsx, sheet CPI (CPIA, CPIB, CPIC), survey 2025 Q1",
+    "Philadelphia Fed RTDSM pcpiMvMd.xlsx (bands)",
+    "ALFRED CPIAUCSL, vintage 2025-01-15 (anchor) and first vintage after each December (first published)",
+    "FRED CPIAUCSL, vintage 2026-11-10 (revised)"
+   ]
+  },
+  {
+   "id": "us-tariffs-10y",
+   "region": "US",
+   "title": "“Liberation Day” tariffs",
+   "short": "Tariffs",
+   "date": "2025-04-02",
+   "topic": "Rates",
+   "measure": "US 10-year Treasury yield, daily close",
+   "unit": "%",
+   "unitShort": "%",
+   "axis": "day",
+   "forecast": {
+    "label": "Treasury par curve, 2 Apr 2025 close (held flat)",
+    "published": "2025-04-02",
+    "note": "Flat at the prior close: a market price, not a pure forecast.",
+    "points": [
+     {
+      "x": 2025.2493,
+      "v": 4.2,
+      "label": "2025-04-02",
+      "band": 0
+     },
+     {
+      "x": 2025.2521,
+      "v": 4.2,
+      "label": "2025-04-03",
+      "band": 0.08
+     },
+     {
+      "x": 2025.2548,
+      "v": 4.2,
+      "label": "2025-04-04",
+      "band": 0.11
+     },
+     {
+      "x": 2025.263,
+      "v": 4.2,
+      "label": "2025-04-07",
+      "band": 0.13
+     },
+     {
+      "x": 2025.2658,
+      "v": 4.2,
+      "label": "2025-04-08",
+      "band": 0.15
+     },
+     {
+      "x": 2025.2685,
+      "v": 4.2,
+      "label": "2025-04-09",
+      "band": 0.17
+     },
+     {
+      "x": 2025.2712,
+      "v": 4.2,
+      "label": "2025-04-10",
+      "band": 0.18
+     },
+     {
+      "x": 2025.274,
+      "v": 4.2,
+      "label": "2025-04-11",
+      "band": 0.2
+     },
+     {
+      "x": 2025.2822,
+      "v": 4.2,
+      "label": "2025-04-14",
+      "band": 0.21
+     },
+     {
+      "x": 2025.2849,
+      "v": 4.2,
+      "label": "2025-04-15",
+      "band": 0.22
+     },
+     {
+      "x": 2025.2877,
+      "v": 4.2,
+      "label": "2025-04-16",
+      "band": 0.23
+     },
+     {
+      "x": 2025.2904,
+      "v": 4.2,
+      "label": "2025-04-17",
+      "band": 0.24
+     },
+     {
+      "x": 2025.3014,
+      "v": 4.2,
+      "label": "2025-04-21",
+      "band": 0.25
+     },
+     {
+      "x": 2025.3041,
+      "v": 4.2,
+      "label": "2025-04-22",
+      "band": 0.26
+     },
+     {
+      "x": 2025.3068,
+      "v": 4.2,
+      "label": "2025-04-23",
+      "band": 0.26
+     },
+     {
+      "x": 2025.3096,
+      "v": 4.2,
+      "label": "2025-04-24",
+      "band": 0.28
+     },
+     {
+      "x": 2025.3123,
+      "v": 4.2,
+      "label": "2025-04-25",
+      "band": 0.28
+     },
+     {
+      "x": 2025.3205,
+      "v": 4.2,
+      "label": "2025-04-28",
+      "band": 0.3
+     },
+     {
+      "x": 2025.3233,
+      "v": 4.2,
+      "label": "2025-04-29",
+      "band": 0.31
+     },
+     {
+      "x": 2025.326,
+      "v": 4.2,
+      "label": "2025-04-30",
+      "band": 0.32
+     },
+     {
+      "x": 2025.3288,
+      "v": 4.2,
+      "label": "2025-05-01",
+      "band": 0.34
+     },
+     {
+      "x": 2025.3315,
+      "v": 4.2,
+      "label": "2025-05-02",
+      "band": 0.34
+     },
+     {
+      "x": 2025.3397,
+      "v": 4.2,
+      "label": "2025-05-05",
+      "band": 0.35
+     },
+     {
+      "x": 2025.3425,
+      "v": 4.2,
+      "label": "2025-05-06",
+      "band": 0.36
+     },
+     {
+      "x": 2025.3452,
+      "v": 4.2,
+      "label": "2025-05-07",
+      "band": 0.37
+     },
+     {
+      "x": 2025.3479,
+      "v": 4.2,
+      "label": "2025-05-08",
+      "band": 0.38
+     },
+     {
+      "x": 2025.3507,
+      "v": 4.2,
+      "label": "2025-05-09",
+      "band": 0.39
+     },
+     {
+      "x": 2025.3589,
+      "v": 4.2,
+      "label": "2025-05-12",
+      "band": 0.4
+     },
+     {
+      "x": 2025.3616,
+      "v": 4.2,
+      "label": "2025-05-13",
+      "band": 0.41
+     },
+     {
+      "x": 2025.3644,
+      "v": 4.2,
+      "label": "2025-05-14",
+      "band": 0.41
+     },
+     {
+      "x": 2025.3671,
+      "v": 4.2,
+      "label": "2025-05-15",
+      "band": 0.42
+     }
+    ]
+   },
+   "history": [
+    {
+     "x": 2025.2247,
+     "v": 4.34,
+     "label": "2025-03-24",
+     "pub": "2025-03-24"
+    },
+    {
+     "x": 2025.2274,
+     "v": 4.31,
+     "label": "2025-03-25",
+     "pub": "2025-03-25"
+    },
+    {
+     "x": 2025.2301,
+     "v": 4.35,
+     "label": "2025-03-26",
+     "pub": "2025-03-26"
+    },
+    {
+     "x": 2025.2329,
+     "v": 4.38,
+     "label": "2025-03-27",
+     "pub": "2025-03-27"
+    },
+    {
+     "x": 2025.2356,
+     "v": 4.27,
+     "label": "2025-03-28",
+     "pub": "2025-03-28"
+    },
+    {
+     "x": 2025.2438,
+     "v": 4.23,
+     "label": "2025-03-31",
+     "pub": "2025-03-31"
+    },
+    {
+     "x": 2025.2466,
+     "v": 4.17,
+     "label": "2025-04-01",
+     "pub": "2025-04-01"
+    },
+    {
+     "x": 2025.2493,
+     "v": 4.2,
+     "label": "2025-04-02",
+     "pub": "2025-04-02"
+    }
+   ],
+   "obs": [
+    {
+     "x": 2025.2521,
+     "v": 4.06,
+     "label": "2025-04-03",
+     "pub": "2025-04-03"
+    },
+    {
+     "x": 2025.2548,
+     "v": 4.01,
+     "label": "2025-04-04",
+     "pub": "2025-04-04"
+    },
+    {
+     "x": 2025.263,
+     "v": 4.15,
+     "label": "2025-04-07",
+     "pub": "2025-04-07"
+    },
+    {
+     "x": 2025.2658,
+     "v": 4.26,
+     "label": "2025-04-08",
+     "pub": "2025-04-08"
+    },
+    {
+     "x": 2025.2685,
+     "v": 4.34,
+     "label": "2025-04-09",
+     "pub": "2025-04-09"
+    },
+    {
+     "x": 2025.2712,
+     "v": 4.4,
+     "label": "2025-04-10",
+     "pub": "2025-04-10"
+    },
+    {
+     "x": 2025.274,
+     "v": 4.48,
+     "label": "2025-04-11",
+     "pub": "2025-04-11"
+    },
+    {
+     "x": 2025.2822,
+     "v": 4.38,
+     "label": "2025-04-14",
+     "pub": "2025-04-14"
+    },
+    {
+     "x": 2025.2849,
+     "v": 4.35,
+     "label": "2025-04-15",
+     "pub": "2025-04-15"
+    },
+    {
+     "x": 2025.2877,
+     "v": 4.29,
+     "label": "2025-04-16",
+     "pub": "2025-04-16"
+    },
+    {
+     "x": 2025.2904,
+     "v": 4.34,
+     "label": "2025-04-17",
+     "pub": "2025-04-17"
+    },
+    {
+     "x": 2025.3014,
+     "v": 4.42,
+     "label": "2025-04-21",
+     "pub": "2025-04-21"
+    },
+    {
+     "x": 2025.3041,
+     "v": 4.41,
+     "label": "2025-04-22",
+     "pub": "2025-04-22"
+    },
+    {
+     "x": 2025.3068,
+     "v": 4.4,
+     "label": "2025-04-23",
+     "pub": "2025-04-23"
+    },
+    {
+     "x": 2025.3096,
+     "v": 4.32,
+     "label": "2025-04-24",
+     "pub": "2025-04-24"
+    },
+    {
+     "x": 2025.3123,
+     "v": 4.29,
+     "label": "2025-04-25",
+     "pub": "2025-04-25"
+    },
+    {
+     "x": 2025.3205,
+     "v": 4.23,
+     "label": "2025-04-28",
+     "pub": "2025-04-28"
+    },
+    {
+     "x": 2025.3233,
+     "v": 4.19,
+     "label": "2025-04-29",
+     "pub": "2025-04-29"
+    },
+    {
+     "x": 2025.326,
+     "v": 4.17,
+     "label": "2025-04-30",
+     "pub": "2025-04-30"
+    },
+    {
+     "x": 2025.3288,
+     "v": 4.25,
+     "label": "2025-05-01",
+     "pub": "2025-05-01"
+    },
+    {
+     "x": 2025.3315,
+     "v": 4.33,
+     "label": "2025-05-02",
+     "pub": "2025-05-02"
+    },
+    {
+     "x": 2025.3397,
+     "v": 4.36,
+     "label": "2025-05-05",
+     "pub": "2025-05-05"
+    },
+    {
+     "x": 2025.3425,
+     "v": 4.3,
+     "label": "2025-05-06",
+     "pub": "2025-05-06"
+    },
+    {
+     "x": 2025.3452,
+     "v": 4.26,
+     "label": "2025-05-07",
+     "pub": "2025-05-07"
+    },
+    {
+     "x": 2025.3479,
+     "v": 4.37,
+     "label": "2025-05-08",
+     "pub": "2025-05-08"
+    },
+    {
+     "x": 2025.3507,
+     "v": 4.37,
+     "label": "2025-05-09",
+     "pub": "2025-05-09"
+    },
+    {
+     "x": 2025.3589,
+     "v": 4.45,
+     "label": "2025-05-12",
+     "pub": "2025-05-12"
+    },
+    {
+     "x": 2025.3616,
+     "v": 4.49,
+     "label": "2025-05-13",
+     "pub": "2025-05-13"
+    },
+    {
+     "x": 2025.3644,
+     "v": 4.53,
+     "label": "2025-05-14",
+     "pub": "2025-05-14"
+    },
+    {
+     "x": 2025.3671,
+     "v": 4.45,
+     "label": "2025-05-15",
+     "pub": "2025-05-15"
+    }
+   ],
+   "revised": [],
+   "revisedNote": "Market yields are not revised.",
+   "domain": [
+    2025.2217,
+    2025.3731
+   ],
+   "guide": {
+    "meaning": "The yield at the close before the event, held flat, against the closes that followed.",
+    "why": "Long yields rose while stocks fell, unusual for a risk-off shock; a post-cut-off test.",
+    "weakness": "Band = 90th percentile of |k-trading-day change| in DGS10, 2010-2019. Tariffs were announced after the 2 Apr close and partly paused on 9 Apr.",
+    "example": "2025-04-03: priced 4.20%, closed 4.06%."
+   },
+   "sources": [
+    "US Treasury, Daily Treasury Par Yield Curve Rates (10 Yr column), 2025-03 to 2025-05",
+    "FRED DGS10, 2010-2019 (bands)"
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "id": "us-watch-cpi-2026",
+   "question": "Will US CPI inflation for 2026 (Q4 on Q4) land within the usual miss of the latest SPF median?",
+   "measure": "CPI inflation, Q4 on Q4",
+   "unit": "%",
+   "topic": "Prices",
+   "forecast": {
+    "value": 3.81,
+    "source": "Philadelphia Fed SPF 2026 Q4 median (CPIA)",
+    "published": "2026-11-16"
+   },
+   "latest": {
+    "value": 3.72,
+    "period": "2026-09",
+    "released": "2026-11-10",
+    "source": "FRED CPIAUCSL, 12-month change"
+   },
+   "band": 0.6,
+   "ratio_so_far": -0.24,
+   "resolves": "2027-01 (December CPI release; date not yet on FRED calendar)",
+   "note": "Running ratio uses the Q4 2026 months published so far (1 of 3) against Q4 2025, which lacks October 2025 (never published). Latest 12-month rate shown is for 2026-09; 2026-10 has no year-earlier month."
+  },
+  {
+   "id": "us-watch-unemp-2026q4",
+   "question": "Will the US unemployment rate in 2026 Q4 average within the usual miss of the SPF median?",
+   "measure": "Unemployment rate, quarterly average",
+   "unit": "%",
+   "topic": "Jobs",
+   "forecast": {
+    "value": 4.19,
+    "source": "Philadelphia Fed SPF 2026 Q4 median (UNEMP2)",
+    "published": "2026-11-16"
+   },
+   "latest": {
+    "value": 4.1,
+    "period": "2026-10",
+    "released": "2026-11-06",
+    "source": "FRED UNRATE"
+   },
+   "band": 0.2,
+   "ratio_so_far": -0.42,
+   "resolves": "2027-01 (December jobs report; date not yet on FRED calendar)",
+   "note": "Running ratio uses 1 of 3 months of the quarter."
+  },
+  {
+   "id": "us-watch-gdp-2026",
+   "question": "Will US real GDP growth for 2026 (annual average) land within the usual miss of the SPF median?",
+   "measure": "Real GDP growth, annual average",
+   "unit": "%",
+   "topic": "Growth",
+   "forecast": {
+    "value": 2.38,
+    "source": "Philadelphia Fed SPF 2026 Q4 median (RGDPA over RTDSM 2025 level)",
+    "published": "2026-11-16"
+   },
+   "latest": {
+    "value": 2.34,
+    "period": "2026 Q3",
+    "released": "2026-11-25",
+    "source": "FRED GDPC1; growth so far if later quarters stay flat (carry-over)"
+   },
+   "band": 0.25,
+   "ratio_so_far": -0.15,
+   "resolves": "2027-01 (Q4 advance GDP; date not yet on FRED calendar)",
+   "note": "Latest value is a carry-over estimate, not a published annual figure; revisions continue for years."
+  },
+  {
+   "id": "us-watch-10y-2026q4",
+   "question": "Will the 10-year Treasury yield average for 2026 Q4 land within the usual miss of the SPF median?",
+   "measure": "10-year Treasury yield, quarterly average",
+   "unit": "%",
+   "topic": "Rates",
+   "forecast": {
+    "value": 5.0,
+    "source": "Philadelphia Fed SPF 2026 Q4 median (TBOND2)",
+    "published": "2026-11-16"
+   },
+   "latest": {
+    "value": 4.94,
+    "period": "2026-11-27",
+    "released": "2026-11-27",
+    "source": "US Treasury daily par yield curve, 10 Yr"
+   },
+   "band": 0.29,
+   "ratio_so_far": 0.19,
+   "resolves": "2026-12-31",
+   "note": "Running ratio uses the average of 39 trading days so far; band from 112 past current-quarter forecasts."
+  },
+  {
+   "id": "us-watch-deficit-fy2027",
+   "question": "Will the FY2027 federal deficit land within the usual miss of CBO’s latest baseline?",
+   "measure": "Federal budget deficit, fiscal year",
+   "unit": "$bn",
+   "topic": "Borrowing",
+   "forecast": {
+    "value": 1883,
+    "source": "CBO baseline 2026-02 (eval-projections baselines.csv), year 2",
+    "published": "2026-02"
+   },
+   "latest": {
+    "value": 404,
+    "period": "FY2027 to 2026-10",
+    "released": "2026-11-12",
+    "source": "Treasury Fiscal Data, MTS table 1, Year-to-Date deficit"
+   },
+   "band": 728,
+   "ratio_so_far": null,
+   "resolves": "2027-10 (September MTS for FY2027)",
+   "note": "Fiscal-year-to-date only, so no running ratio. Band = year-2 CBO usual miss (share of GDP) times the latest full fiscal-year GDP. CBO may have published a newer baseline than the GitHub file."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Philadelphia Fed, Survey of Professional Forecasters: median forecasts (medianlevel.xlsx) and release dates",
+   "url": "https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/survey-of-professional-forecasters",
+   "licence": "Free to use with attribution to the Federal Reserve Bank of Philadelphia (see philadelphiafed.org terms)."
+  },
+  {
+   "name": "Philadelphia Fed, Real-Time Data Set for Macroeconomists (ROUTPUT, RUC, PCPI vintages)",
+   "url": "https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/real-time-data-set-for-macroeconomists",
+   "licence": "Free to use with attribution to the Federal Reserve Bank of Philadelphia."
+  },
+  {
+   "name": "ALFRED / FRED, Federal Reserve Bank of St. Louis (GDPC1, UNRATE, CPIAUCSL, MTSDS133FMS, GDP, DGS2, DGS10)",
+   "url": "https://alfred.stlouisfed.org/",
+   "licence": "Underlying BEA/BLS/Treasury/Fed data are US public domain; FRED terms of use apply to the service."
+  },
+  {
+   "name": "Congressional Budget Office, eval-projections (baselines.csv, actuals.csv)",
+   "url": "https://github.com/US-CBO/eval-projections",
+   "licence": "US government work, public domain."
+  },
+  {
+   "name": "US Treasury, Daily Treasury Par Yield Curve Rates",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+   "licence": "US government work, public domain."
+  },
+  {
+   "name": "US Treasury, Fiscal Data: Monthly Treasury Statement table 1",
+   "url": "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/",
+   "licence": "US government work, public domain."
+  }
+ ]
+}

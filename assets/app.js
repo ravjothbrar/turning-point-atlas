@@ -224,14 +224,21 @@
       });
     }
 
-    // events
-    D.events.forEach(function (e) {
-      if (!onMap(e)) return;
+    // events (selected first so its label wins)
+    var placed = [];
+    var dotOf = function (e) {
+      var a0 = analyse(e).best, r0 = a0 ? a0.ratio : null;
+      var rr = r0 == null ? 5 : Math.max(4, Math.min(narrow ? 11 : 15, 3 + 4.2 * Math.log2(1 + r0)));
+      var yy = Y(e.topic) + (e.region === 'US' ? 1 : -1) * (state.region === 'ALL' ? Math.min(11, rh * 0.24) : 0);
+      return { x: X(dy(e.date)) - rr - 4, y: yy - rr - 4, w: 2 * rr + 8, h: 2 * rr + 8 };
+    };
+    D.events.filter(onMap).forEach(function (e) { placed.push(dotOf(e)); });
+    D.events.filter(onMap).sort(function (a, b) { return (b.id === state.sel) - (a.id === state.sel); }).forEach(function (e) {
       var a = analyse(e).best;
       var r = a ? a.ratio : null;
-      var rad = r == null ? 6 : Math.max(5, Math.min(24, 4 + 6 * Math.sqrt(r)));
+      var rad = r == null ? 5 : Math.max(4, Math.min(narrow ? 11 : 15, 3 + 4.2 * Math.log2(1 + r)));
       var cx = X(dy(e.date)), cy = Y(e.topic);
-      cy += (e.region === 'US' ? 1 : -1) * (state.region === 'ALL' ? Math.min(9, rh * 0.18) : 0);
+      cy += (e.region === 'US' ? 1 : -1) * (state.region === 'ALL' ? Math.min(11, rh * 0.24) : 0);
       var cls = 'ev-dot ' + (r == null ? 'pending' : r >= 1 ? 'unusual' : 'within') + (e.id === state.sel ? ' sel' : '');
       var g = el('g', { class: cls, tabindex: 0, role: 'button', 'aria-pressed': e.id === state.sel, 'aria-label': e.title + ', ' + fmtDate(e.date) + ', gap ' + (r == null ? 'not yet scored' : fmtR(r) + ' usual miss') }, svg);
       el('circle', { class: 'hit', cx: cx, cy: cy, r: Math.max(rad + 6, 18) }, g);
@@ -245,6 +252,13 @@
       var right = cx < W - 150;
       var t = el('text', { x: right ? cx + rad + 8 : cx - rad - 8, y: cy + 3.5, 'text-anchor': right ? 'start' : 'end' }, g);
       t.textContent = (narrow && e.id !== state.sel) ? (r == null ? '…' : fmtR(r)) : (state.region === 'ALL' ? e.region + ' · ' : '') + e.short.toUpperCase() + ' ' + (r == null ? '· PENDING' : fmtR(r));
+      // keep labels from colliding: try right, then left, then ratio only
+      var bb = function () { var q = t.getBBox(); return { x: q.x - 2, y: q.y, w: q.width + 4, h: q.height }; };
+      var hit = function (q) { return placed.some(function (p) { return q.x < p.x + p.w && p.x < q.x + q.w && q.y < p.y + p.h && p.y < q.y + q.h; }) || q.x < L - 4 || q.x + q.w > W; };
+      var box = bb();
+      if (hit(box)) { t.setAttribute('x', right ? cx - rad - 8 : cx + rad + 8); t.setAttribute('text-anchor', right ? 'end' : 'start'); box = bb(); }
+      if (hit(box) && e.id !== state.sel) { t.textContent = r == null ? '' : fmtR(r); box = bb(); if (hit(box)) t.textContent = ''; box = bb(); }
+      placed.push(box);
       g.addEventListener('click', function () { select(e.id); });
       g.addEventListener('keydown', function (ev) { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); select(e.id); } });
       g.addEventListener('mousemove', function (ev) {
@@ -668,7 +682,7 @@
     $('watchChip').textContent = w.length + ' OPEN';
     $('watch').innerHTML = w.length ? w.map(function (q) {
       var unitObj = { unit: q.unit, axis: 'year' };
-      var r = q.ratio_so_far, max = 3;
+      var r = q.ratio_so_far == null ? null : Math.abs(q.ratio_so_far), max = 3;
       return '<div class="wq"><p>' + esc(q.question) + '</p>' +
         '<div class="wr"><span>EXPECTED</span><b>' + (q.forecast ? fmtV(unitObj, q.forecast.value) : '—') + '</b></div>' +
         '<div class="mt">' + esc(q.forecast ? (q.forecast.source || '') + (q.forecast.published ? ', ' + fmtDate(q.forecast.published) : '') : '') + '</div>' +
@@ -796,7 +810,10 @@
     $('rtLive').addEventListener('click', function () { setRTab('live'); });
     tickClock(); setInterval(tickClock, 1000);
     render(); renderEvidence(); boot();
-    loadExtra().then(function () { buildTabs(); render(); renderEvidence(); });
+    loadExtra().then(function () {
+      try { var q2 = new URLSearchParams(location.search).get('e'); if (q2 && D.events.some(function (e) { return e.id === q2; })) state.sel = q2; } catch (err) { /* ignore */ }
+      buildTabs(); render(); renderEvidence();
+    });
     pollFiscal(); setInterval(pollFiscal, 10 * 60 * 1000);
     pollYields(); setInterval(pollYields, 15 * 60 * 1000);
     setInterval(function () { loadExtra().then(function () { render(); }); }, 30 * 60 * 1000);
