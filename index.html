@@ -42,7 +42,7 @@
         <div class="ih-right">
           <span class="chip chip-status" id="liveChip" title="Live wire status"><i class="live"></i>LIVE <b id="liveN">—</b></span>
           <span class="chip">UTC <b id="clock">—</b></span>
-          <span class="chip chip-amber" title="Figures transcribed from published releases; not yet checked against source files">EXPLORATORY</span>
+          <span class="chip chip-amber" title="Exploratory: candidate events, not a complete scan">EXPLORATORY</span>
           <button class="btn" type="button" id="guideBtn">WHAT THESE LAYERS MEAN</button>
         </div>
       </div>
@@ -127,7 +127,7 @@
           <div class="pb"><ol class="tests" id="tests"></ol></div>
         </section>
         <section class="panel">
-          <header class="ph"><h3>SOURCES</h3><span class="pchip">TO VERIFY</span></header>
+          <header class="ph"><h3>SOURCES</h3><span class="pchip">PRIMARY</span></header>
           <div class="pb"><ul class="srcs" id="srcs"></ul></div>
         </section>
         </div>
@@ -175,7 +175,7 @@
   <figure class="ev-frame">
     <div class="ev-head"><span>GAP ÷ 90TH-PCT PAST MISS · LARGEST PER EVENT</span><span class="ev-big" id="evBig">—</span></div>
     <div class="ev-metric" id="evRows"></div>
-    <figcaption>Above 1× passes the fourth test. Bands are provisional until recomputed from the OBR database.</figcaption>
+    <figcaption>Above 1× passes the fourth test. Bands: 90th-percentile past error, same horizon.</figcaption>
   </figure>
   <p class="src">Source: OBR, HM Treasury, ONS, Bank of England releases named in the instrument · built <span class="built">29 Nov 2026</span></p>
 </section>
@@ -188,7 +188,7 @@
     <li>Forecasts are infrequent; other news lands in between.</li>
     <li>Some forecasts assume policy stays as announced.</li>
     <li>Five chosen shocks can’t show how often paths break.</li>
-    <li>Figures are not yet checked against source files.</li>
+    <li>Some bands rest on only a handful of past forecasts.</li>
   </ul>
 </section>
 
@@ -205,14 +205,14 @@
       <tr><th>REWIND</th><td>Hides every figure published after the chosen date</td></tr>
       <tr><th>LAYERS</th><td>6, each with a four-line signal guide</td></tr>
       <tr><th>USE</th><td>Rewindable test questions for AI forecasters: a date, an expectation to beat, an outcome to score</td></tr>
-      <tr><th>STACK</th><td>Static site · hand-written SVG · no server, no build</td></tr>
-      <tr><th>BUILT</th><td>29 Nov 2026 · exploratory</td></tr>
+      <tr><th>STACK</th><td>Static site · hand-written SVG · GitHub Actions refresh · no server, no build</td></tr>
+      <tr><th>BUILT</th><td>29 Nov 2026 · exploratory · data refreshes every 6 hours</td></tr>
     </table>
     <div class="spec-side">
       <p class="cli-note">Rewind to the day before, then score.</p>
       <div class="cmd"><pre id="cmdText"><span class="pr">&gt;</span> rewind 2022-02-23
 <span class="pr">&gt;</span> expect cpi 2022 = 4.0%
-<span class="pr">&gt;</span> score cpi 2022 → 9.1% · gap 3.4×</pre><button type="button" class="copy" id="copyBtn">COPY</button></div>
+<span class="pr">&gt;</span> score cpi 2022 → 9.1% · gap 4.3×</pre><button type="button" class="copy" id="copyBtn">COPY</button></div>
     </div>
   </div>
 </section>
@@ -225,12 +225,12 @@
   </div>
   <div class="label">[Data credits]</div>
   <ul class="credits">
-    <li><b>OBR</b>, Economic and fiscal outlooks, Mar 2016, Mar 2020, Oct 2021 · reuse terms to confirm</li>
+    <li><b>OBR</b>, historical official forecasts database (Oct 2026) · Open Government Licence</li>
     <li><b>HM Treasury</b>, Budget 2008 economic forecast · Open Government Licence</li>
     <li><b>ONS</b>, GDP, business investment, public sector finances, CPI · Open Government Licence</li>
-    <li><b>Bank of England</b>, yield curve archive · terms published separately, to confirm</li>
+    <li><b>Bank of England</b>, database (IUDMNZC) and yield-curve archive · Open Government Licence, except selected exchange-rate and third-party series</li>
   </ul>
-  <p class="foot-meta">Independent project. Not affiliated with the OBR, ONS, HM Treasury or the Bank of England. Every figure is transcribed and awaits checking against the source file. Built 29 Nov 2026.</p>
+  <p class="foot-meta">Independent project. Not affiliated with the OBR, ONS, HM Treasury or the Bank of England. UK figures checked against OBR, ONS and Bank of England files on 29 Nov 2026; some pre-2011 release days are month-accurate only. Built 29 Nov 2026.</p>
 </footer>
 
 <div class="tooltip" id="tip" hidden></div>

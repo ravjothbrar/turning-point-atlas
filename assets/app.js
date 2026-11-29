@@ -69,9 +69,12 @@
 
   // gap analysis using only first-published outcomes visible at the rewind date
   function analyse(e, useAll) {
-    var out = [], best = null;
+    var out = [], best = null, ev = dy(e.date);
+    // only score periods that end after the event (annual ±0.5y, fiscal/quarter/month by axis)
+    var half = { year: 0.5, fy: 0.5, quarter: 0.125, month: 0.042, day: 0.002 }[e.axis] || 0.5;
     e.obs.forEach(function (o) {
       if (!useAll && !seen(o.pub)) return;
+      if (o.x + half < ev) return;
       var f = e.forecast.points.find(function (p) { return p.label === o.label; });
       if (!f || !f.band) return;
       var gap = o.v - f.v, r = Math.abs(gap) / f.band;
