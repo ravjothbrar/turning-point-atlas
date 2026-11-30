@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T17:03:06Z",
+ "generated": "2026-11-30T00:19:14Z",
  "signals": [
   {
    "id": "us_cpi",
@@ -1434,7 +1434,8 @@
     "Aug 2026",
     "Sep 2026"
    ],
-   "note": "Month-on-month % change computed from the ONS monthly GVA index."
+   "note": "Month-on-month % change computed from the ONS monthly GVA index.",
+   "stale": true
   },
   {
    "id": "uk_psnb",
@@ -1503,7 +1504,8 @@
     "Sep 2026",
     "Oct 2026"
    ],
-   "note": "PSNB excluding public sector banks, not seasonally adjusted. ONS publishes borrowing as a negative number; sign flipped here so positive = borrowing."
+   "note": "PSNB excluding public sector banks, not seasonally adjusted. ONS publishes borrowing as a negative number; sign flipped here so positive = borrowing.",
+   "stale": true
   },
   {
    "id": "uk_bank_rate",
@@ -1643,5 +1645,14 @@
    "note": "Nominal zero-coupon yield at 10 years from the BoE fitted curve (published with ~1 day lag)."
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "id": "uk_gdp_monthly",
+   "message": "fetch failed: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "id": "uk_psnb",
+   "message": "fetch failed: HTTP Error 429: Too Many Requests"
+  }
+ ]
 }
