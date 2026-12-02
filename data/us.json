@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T16:09:15+00:00",
+ "generated": "2026-12-02T15:11:08+00:00",
  "region": "US",
  "events": [
   {
@@ -955,7 +955,7 @@
     "example": "2023-03-13: priced 5.05%, closed 4.03%."
    },
    "sources": [
-    "US Treasury, Daily Treasury Par Yield Curve Rates (2 Yr column), 2023-02 to 2023-05",
+    "FRED DGS2 (Treasury CSV unavailable at build time), 2023-02 to 2023-05",
     "FRED DGS2, 2010-2019 (bands)"
    ]
   },
@@ -1504,7 +1504,7 @@
     "example": "2025-04-03: priced 4.20%, closed 4.06%."
    },
    "sources": [
-    "US Treasury, Daily Treasury Par Yield Curve Rates (10 Yr column), 2025-03 to 2025-05",
+    "FRED DGS10 (Treasury CSV unavailable at build time), 2025-03 to 2025-05",
     "FRED DGS10, 2010-2019 (bands)"
    ]
   }
