@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T15:08:48Z",
+ "generated": "2026-12-03T19:33:03Z",
  "signals": [
   {
    "id": "us_cpi",
@@ -212,19 +212,17 @@
    "region": "US",
    "topic": "Prices",
    "name": "US 5y breakeven inflation",
-   "value": 2.17,
+   "value": 2.19,
    "unit": "%",
-   "period": "2026-11-30",
-   "released": "2026-11-30",
-   "prev": 2.16,
-   "change": 0.01,
+   "period": "2026-12-02",
+   "released": "2026-12-02",
+   "prev": 2.2,
+   "change": -0.01,
    "freq": "daily",
    "source": "FRED (St. Louis Fed)",
    "series": "T5YIE",
    "url": "https://fred.stlouisfed.org/series/T5YIE",
    "spark": [
-    2.47,
-    2.45,
     2.49,
     2.47,
     2.46,
@@ -246,11 +244,11 @@
     2.11,
     2.13,
     2.16,
-    2.17
+    2.17,
+    2.2,
+    2.19
    ],
    "spark_labels": [
-    "2026-10-26",
-    "2026-10-27",
     "2026-10-28",
     "2026-10-29",
     "2026-10-30",
@@ -272,7 +270,9 @@
     "2026-11-24",
     "2026-11-25",
     "2026-11-27",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02"
    ]
   },
   {
@@ -416,18 +416,17 @@
    "region": "US",
    "topic": "Jobs",
    "name": "US initial jobless claims",
-   "value": 189.0,
+   "value": 181.0,
    "unit": "k",
-   "period": "2026-11-21",
-   "released": "2026-11-25",
-   "prev": 202.0,
-   "change": -13.0,
+   "period": "2026-11-28",
+   "released": "2026-12-03",
+   "prev": 191.0,
+   "change": -10.0,
    "freq": "weekly",
    "source": "FRED (St. Louis Fed)",
    "series": "ICSA",
    "url": "https://fred.stlouisfed.org/series/ICSA",
    "spark": [
-    227.0,
     216.0,
     217.0,
     217.0,
@@ -450,10 +449,10 @@
     191.0,
     202.0,
     202.0,
-    189.0
+    191.0,
+    181.0
    ],
    "spark_labels": [
-    "2026-06-13",
     "2026-06-20",
     "2026-06-27",
     "2026-07-04",
@@ -476,7 +475,8 @@
     "2026-10-31",
     "2026-11-07",
     "2026-11-14",
-    "2026-11-21"
+    "2026-11-21",
+    "2026-11-28"
    ]
   },
   {
@@ -554,16 +554,15 @@
    "name": "US effective fed funds rate",
    "value": 3.89,
    "unit": "%",
-   "period": "2026-11-30",
-   "released": "2026-12-01",
-   "prev": 3.88,
-   "change": 0.01,
+   "period": "2026-12-01",
+   "released": "2026-12-02",
+   "prev": 3.89,
+   "change": 0.0,
    "freq": "daily",
    "source": "FRED (St. Louis Fed)",
    "series": "DFF",
    "url": "https://fred.stlouisfed.org/series/DFF",
    "spark": [
-    4.33,
     4.33,
     4.33,
     4.33,
@@ -586,10 +585,10 @@
     3.63,
     3.88,
     3.88,
+    3.89,
     3.89
    ],
    "spark_labels": [
-    "Dec 2024",
     "Jan 2025",
     "Feb 2025",
     "Mar 2025",
@@ -612,7 +611,8 @@
     "Aug 2026",
     "Sep 2026",
     "Oct 2026",
-    "2026-11-30"
+    "Nov 2026",
+    "2026-12-01"
    ]
   },
   {
@@ -620,18 +620,17 @@
    "region": "US",
    "topic": "Rates",
    "name": "US 2y Treasury yield",
-   "value": 4.74,
+   "value": 4.84,
    "unit": "%",
-   "period": "2026-11-30",
-   "released": "2026-12-01",
-   "prev": 4.69,
-   "change": 0.05,
+   "period": "2026-12-01",
+   "released": "2026-12-02",
+   "prev": 4.74,
+   "change": 0.1,
    "freq": "daily",
    "source": "FRED (St. Louis Fed)",
    "series": "DGS2",
    "url": "https://fred.stlouisfed.org/series/DGS2",
    "spark": [
-    4.68,
     4.7,
     4.67,
     4.61,
@@ -654,10 +653,10 @@
     4.63,
     4.61,
     4.69,
-    4.74
+    4.74,
+    4.84
    ],
    "spark_labels": [
-    "2026-10-26",
     "2026-10-27",
     "2026-10-28",
     "2026-10-29",
@@ -680,7 +679,8 @@
     "2026-11-24",
     "2026-11-25",
     "2026-11-27",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-01"
    ]
   },
   {
@@ -688,18 +688,17 @@
    "region": "US",
    "topic": "Rates",
    "name": "US 10y Treasury yield",
-   "value": 4.93,
+   "value": 5.06,
    "unit": "%",
-   "period": "2026-11-30",
-   "released": "2026-12-01",
-   "prev": 4.94,
-   "change": -0.01,
+   "period": "2026-12-01",
+   "released": "2026-12-02",
+   "prev": 4.93,
+   "change": 0.13,
    "freq": "daily",
    "source": "FRED (St. Louis Fed)",
    "series": "DGS10",
    "url": "https://fred.stlouisfed.org/series/DGS10",
    "spark": [
-    5.0,
     4.99,
     5.05,
     4.98,
@@ -722,10 +721,10 @@
     4.91,
     4.85,
     4.94,
-    4.93
+    4.93,
+    5.06
    ],
    "spark_labels": [
-    "2026-10-26",
     "2026-10-27",
     "2026-10-28",
     "2026-10-29",
@@ -748,7 +747,8 @@
     "2026-11-24",
     "2026-11-25",
     "2026-11-27",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-01"
    ]
   },
   {
@@ -756,19 +756,17 @@
    "region": "US",
    "topic": "Rates",
    "name": "US 10y minus 2y spread",
-   "value": 0.19,
+   "value": 0.21,
    "unit": "%",
-   "period": "2026-11-30",
-   "released": "2026-11-30",
-   "prev": 0.25,
-   "change": -0.06,
+   "period": "2026-12-02",
+   "released": "2026-12-02",
+   "prev": 0.22,
+   "change": -0.01,
    "freq": "daily",
    "source": "FRED (St. Louis Fed)",
    "series": "T10Y2Y",
    "url": "https://fred.stlouisfed.org/series/T10Y2Y",
    "spark": [
-    0.32,
-    0.29,
     0.38,
     0.37,
     0.38,
@@ -790,11 +788,11 @@
     0.28,
     0.24,
     0.25,
-    0.19
+    0.19,
+    0.22,
+    0.21
    ],
    "spark_labels": [
-    "2026-10-26",
-    "2026-10-27",
     "2026-10-28",
     "2026-10-29",
     "2026-10-30",
@@ -816,7 +814,9 @@
     "2026-11-24",
     "2026-11-25",
     "2026-11-27",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02"
    ]
   },
   {
@@ -826,16 +826,15 @@
    "name": "US 30y mortgage rate",
    "value": 7.21,
    "unit": "%",
-   "period": "2026-11-25",
-   "released": "2026-11-25",
-   "prev": 7.28,
-   "change": -0.07,
+   "period": "2026-12-03",
+   "released": "2026-12-03",
+   "prev": 7.21,
+   "change": 0.0,
    "freq": "weekly",
    "source": "FRED (St. Louis Fed)",
    "series": "MORTGAGE30US",
    "url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
    "spark": [
-    6.47,
     6.49,
     6.43,
     6.49,
@@ -858,10 +857,10 @@
     7.18,
     7.11,
     7.28,
+    7.21,
     7.21
    ],
    "spark_labels": [
-    "2026-06-18",
     "2026-06-25",
     "2026-07-02",
     "2026-07-09",
@@ -884,7 +883,8 @@
     "2026-11-05",
     "2026-11-12",
     "2026-11-19",
-    "2026-11-25"
+    "2026-11-25",
+    "2026-12-03"
    ]
   },
   {
@@ -892,18 +892,17 @@
    "region": "US",
    "topic": "Borrowing",
    "name": "US total public debt outstanding",
-   "value": 40.906,
+   "value": 40.8496,
    "unit": "$tn",
-   "period": "2026-11-30",
+   "period": "2026-12-01",
    "released": null,
-   "prev": 40.8229,
-   "change": 0.0831,
+   "prev": 40.906,
+   "change": -0.0564,
    "freq": "daily",
    "source": "US Treasury Fiscal Data",
    "series": "debt_to_penny.tot_pub_debt_out_amt",
    "url": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/debt-to-the-penny",
    "spark": [
-    40.5284,
     40.5823,
     40.5511,
     40.5936,
@@ -926,10 +925,10 @@
     40.7933,
     40.7707,
     40.8229,
-    40.906
+    40.906,
+    40.8496
    ],
    "spark_labels": [
-    "2026-10-26",
     "2026-10-27",
     "2026-10-28",
     "2026-10-29",
@@ -952,7 +951,8 @@
     "2026-11-24",
     "2026-11-25",
     "2026-11-27",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-01"
    ]
   },
   {
@@ -1513,7 +1513,7 @@
    "name": "UK Bank Rate",
    "value": 4.0,
    "unit": "%",
-   "period": "2026-12-01",
+   "period": "2026-12-02",
    "released": null,
    "prev": 4.0,
    "change": 0.0,
@@ -1571,7 +1571,7 @@
     "Sep 2026",
     "Oct 2026",
     "Nov 2026",
-    "2026-12-01"
+    "2026-12-02"
    ]
   },
   {
@@ -1579,18 +1579,17 @@
    "region": "UK",
    "topic": "Rates",
    "name": "UK 10y gilt yield",
-   "value": 5.17,
+   "value": 5.24,
    "unit": "%",
-   "period": "2026-11-30",
+   "period": "2026-12-01",
    "released": null,
-   "prev": 5.16,
-   "change": 0.01,
+   "prev": 5.17,
+   "change": 0.07,
    "freq": "daily",
    "source": "Bank of England",
    "series": "IUDMNZC",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?Travel=NIxAZxSUx&FromSeries=1&ToSeries=50&DAT=RNG&FD=1&FM=Jan&FY=2020&TD=31&TM=Dec&TY=2099&FNY=Y&CSVF=TT&html.x=66&html.y=26&SeriesCodes=IUDMNZC&UsingCodes=Y&Filter=N&title=IUDMNZC&VPD=Y",
    "spark": [
-    5.33,
     5.28,
     5.28,
     5.18,
@@ -1613,10 +1612,10 @@
     5.13,
     5.14,
     5.16,
-    5.17
+    5.17,
+    5.24
    ],
    "spark_labels": [
-    "2026-10-28",
     "2026-10-29",
     "2026-10-30",
     "2026-11-02",
@@ -1639,7 +1638,8 @@
     "2026-11-25",
     "2026-11-26",
     "2026-11-27",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-01"
    ],
    "note": "Nominal zero-coupon yield at 10 years from the BoE fitted curve (published with ~1 day lag)."
   }
