@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T13:28:03+00:00",
+ "generated": "2026-12-05T01:00:24+00:00",
  "region": "US",
  "events": [
   {
@@ -220,31 +220,31 @@
      "x": 2020.125,
      "v": 3.83,
      "label": "2020 Q1",
-     "pub": "2026-11-06"
+     "pub": "2026-12-04"
     },
     {
      "x": 2020.375,
      "v": 13.0,
      "label": "2020 Q2",
-     "pub": "2026-11-06"
+     "pub": "2026-12-04"
     },
     {
      "x": 2020.625,
      "v": 8.8,
      "label": "2020 Q3",
-     "pub": "2026-11-06"
+     "pub": "2026-12-04"
     },
     {
      "x": 2020.875,
      "v": 6.77,
      "label": "2020 Q4",
-     "pub": "2026-11-06"
+     "pub": "2026-12-04"
     },
     {
      "x": 2021.125,
      "v": 6.23,
      "label": "2021 Q1",
-     "pub": "2026-11-06"
+     "pub": "2026-12-04"
     }
    ],
    "revisedNote": "Unemployment is revised only through seasonal factors; changes are small.",
@@ -262,7 +262,7 @@
     "Philadelphia Fed SPF medianlevel.xlsx, sheet UNEMP (UNEMP1-UNEMP6), survey 2020 Q1",
     "Philadelphia Fed RTDSM rucQvMd.xlsx (bands)",
     "ALFRED UNRATE, first vintage after each quarter (first published; April 2020 vintage 2020-05-08)",
-    "FRED UNRATE, vintage 2026-11-06 (revised)"
+    "FRED UNRATE, vintage 2026-12-04 (revised)"
    ]
   },
   {
@@ -1544,15 +1544,15 @@
     "published": "2026-11-16"
    },
    "latest": {
-    "value": 4.1,
-    "period": "2026-10",
-    "released": "2026-11-06",
+    "value": 4.0,
+    "period": "2026-11",
+    "released": "2026-12-04",
     "source": "FRED UNRATE"
    },
    "band": 0.2,
-   "ratio_so_far": -0.42,
+   "ratio_so_far": -0.67,
    "resolves": "2027-01 (December jobs report; date not yet on FRED calendar)",
-   "note": "Running ratio uses 1 of 3 months of the quarter."
+   "note": "Running ratio uses 2 of 3 months of the quarter."
   },
   {
    "id": "us-watch-gdp-2026",
