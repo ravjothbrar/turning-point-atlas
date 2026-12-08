@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T08:16:31+00:00",
+ "generated": "2026-12-08T02:02:50+00:00",
  "region": "US",
  "events": [
   {
@@ -1588,15 +1588,15 @@
     "published": "2026-11-16"
    },
    "latest": {
-    "value": 5.08,
-    "period": "2026-12-03",
-    "released": "2026-12-03",
+    "value": 5.01,
+    "period": "2026-12-07",
+    "released": "2026-12-07",
     "source": "US Treasury daily par yield curve, 10 Yr"
    },
    "band": 0.29,
-   "ratio_so_far": 0.19,
+   "ratio_so_far": 0.18,
    "resolves": "2026-12-31",
-   "note": "Running ratio uses the average of 43 trading days so far; band from 112 past current-quarter forecasts."
+   "note": "Running ratio uses the average of 45 trading days so far; band from 112 past current-quarter forecasts."
   },
   {
    "id": "us-watch-deficit-fy2027",
