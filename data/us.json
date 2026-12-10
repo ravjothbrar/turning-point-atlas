@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T03:05:07+00:00",
+ "generated": "2026-12-10T22:48:38+00:00",
  "region": "US",
  "events": [
   {
@@ -473,19 +473,19 @@
      "x": 2022.5,
      "v": 7.09,
      "label": "2022",
-     "pub": "2026-11-10"
+     "pub": "2026-12-10"
     },
     {
      "x": 2023.5,
      "v": 3.23,
      "label": "2023",
-     "pub": "2026-11-10"
+     "pub": "2026-12-10"
     },
     {
      "x": 2024.5,
      "v": 2.72,
      "label": "2024",
-     "pub": "2026-11-10"
+     "pub": "2026-12-10"
     }
    ],
    "revisedNote": "Seasonally adjusted CPI is revised only through seasonal factors.",
@@ -503,7 +503,7 @@
     "Philadelphia Fed SPF medianlevel.xlsx, sheet CPI (CPIA, CPIB, CPIC), survey 2022 Q1",
     "Philadelphia Fed RTDSM pcpiMvMd.xlsx (bands)",
     "ALFRED CPIAUCSL, vintage 2022-01-12 (anchor) and first vintage after each December (first published)",
-    "FRED CPIAUCSL, vintage 2026-11-10 (revised)"
+    "FRED CPIAUCSL, vintage 2026-12-10 (revised)"
    ]
   },
   {
@@ -1034,7 +1034,7 @@
      "x": 2025.5,
      "v": 2.83,
      "label": "2025",
-     "pub": "2026-11-10"
+     "pub": "2026-12-10"
     }
    ],
    "revisedNote": "Seasonally adjusted CPI is revised only through seasonal factors.",
@@ -1052,7 +1052,7 @@
     "Philadelphia Fed SPF medianlevel.xlsx, sheet CPI (CPIA, CPIB, CPIC), survey 2025 Q1",
     "Philadelphia Fed RTDSM pcpiMvMd.xlsx (bands)",
     "ALFRED CPIAUCSL, vintage 2025-01-15 (anchor) and first vintage after each December (first published)",
-    "FRED CPIAUCSL, vintage 2026-11-10 (revised)"
+    "FRED CPIAUCSL, vintage 2026-12-10 (revised)"
    ]
   },
   {
@@ -1522,15 +1522,15 @@
     "published": "2026-11-16"
    },
    "latest": {
-    "value": 3.72,
-    "period": "2026-09",
-    "released": "2026-11-10",
+    "value": 3.73,
+    "period": "2026-11",
+    "released": "2026-12-10",
     "source": "FRED CPIAUCSL, 12-month change"
    },
    "band": 0.6,
-   "ratio_so_far": -0.24,
+   "ratio_so_far": -0.32,
    "resolves": "2027-01 (December CPI release; date not yet on FRED calendar)",
-   "note": "Running ratio uses the Q4 2026 months published so far (1 of 3) against Q4 2025, which lacks October 2025 (never published). Latest 12-month rate shown is for 2026-09; 2026-10 has no year-earlier month."
+   "note": "Running ratio uses the Q4 2026 months published so far (2 of 3) against Q4 2025, which lacks October 2025 (never published)."
   },
   {
    "id": "us-watch-unemp-2026q4",
@@ -1588,15 +1588,15 @@
     "published": "2026-11-16"
    },
    "latest": {
-    "value": 4.92,
-    "period": "2026-12-09",
-    "released": "2026-12-09",
+    "value": 4.93,
+    "period": "2026-12-10",
+    "released": "2026-12-10",
     "source": "US Treasury daily par yield curve, 10 Yr"
    },
    "band": 0.29,
-   "ratio_so_far": 0.17,
+   "ratio_so_far": 0.16,
    "resolves": "2026-12-31",
-   "note": "Running ratio uses the average of 47 trading days so far; band from 112 past current-quarter forecasts."
+   "note": "Running ratio uses the average of 48 trading days so far; band from 112 past current-quarter forecasts."
   },
   {
    "id": "us-watch-deficit-fy2027",
@@ -1610,9 +1610,9 @@
     "published": "2026-02"
    },
    "latest": {
-    "value": 404,
-    "period": "FY2027 to 2026-10",
-    "released": "2026-11-12",
+    "value": 587,
+    "period": "FY2027 to 2026-11",
+    "released": "2026-12-10",
     "source": "Treasury Fiscal Data, MTS table 1, Year-to-Date deficit"
    },
    "band": 728,
