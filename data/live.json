@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T22:47:50Z",
+ "generated": "2026-12-11T15:09:15Z",
  "signals": [
   {
    "id": "us_cpi",
@@ -1512,7 +1512,7 @@
    "name": "UK Bank Rate",
    "value": 4.0,
    "unit": "%",
-   "period": "2026-12-09",
+   "period": "2026-12-10",
    "released": null,
    "prev": 4.0,
    "change": 0.0,
@@ -1570,7 +1570,7 @@
     "Sep 2026",
     "Oct 2026",
     "Nov 2026",
-    "2026-12-09"
+    "2026-12-10"
    ]
   },
   {
@@ -1578,18 +1578,17 @@
    "region": "UK",
    "topic": "Rates",
    "name": "UK 10y gilt yield",
-   "value": 5.11,
+   "value": 5.12,
    "unit": "%",
-   "period": "2026-12-08",
+   "period": "2026-12-09",
    "released": null,
-   "prev": 5.13,
-   "change": -0.02,
+   "prev": 5.11,
+   "change": 0.01,
    "freq": "daily",
    "source": "Bank of England",
    "series": "IUDMNZC",
    "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?Travel=NIxAZxSUx&FromSeries=1&ToSeries=50&DAT=RNG&FD=1&FM=Jan&FY=2020&TD=31&TM=Dec&TY=2099&FNY=Y&CSVF=TT&html.x=66&html.y=26&SeriesCodes=IUDMNZC&UsingCodes=Y&Filter=N&title=IUDMNZC&VPD=Y",
    "spark": [
-    5.13,
     5.14,
     5.13,
     5.19,
@@ -1612,10 +1611,10 @@
     5.24,
     5.16,
     5.13,
-    5.11
+    5.11,
+    5.12
    ],
    "spark_labels": [
-    "2026-11-05",
     "2026-11-06",
     "2026-11-09",
     "2026-11-10",
@@ -1638,7 +1637,8 @@
     "2026-12-03",
     "2026-12-04",
     "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09"
    ],
    "note": "Nominal zero-coupon yield at 10 years from the BoE fitted curve (published with ~1 day lag)."
   }
